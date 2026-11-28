@@ -49,13 +49,22 @@ def add_confidence(current_confidence, streak):
 def main():
 
     print(
-        'please select test mode', '\n',
+        'please select test mode: [TYPE 1, 2 OR 3]', '\n',
         '1. standard', '\n',
-        '2. least confident', '\n',
-        '3. last tested', '\n'
+        '2. prioritize least confident', '\n',
+        '3. prioritize time since last tested', '\n'
         )
 
-    mode = int(input())
+    mode = None                                                     #USER MODE SELECT
+    valid_modes = [1, 2, 3]
+    error_msg = 'incorrect user input. please select 1, 2 or 3'
+    while mode not in valid_modes:                                  
+        try:                                                        
+            mode = int(input())                                     #user select mode(convert input to int)
+            if mode not in valid_modes:                             #check if user input is correct
+                    print(error_msg)                                #return error
+        except Exception:                                           #if user does not submitt a number, cannot be converted to int
+            print(error_msg)                                        #return error
 
     with open('content.json') as f:         #read content.json
         entries = json.load(f)              #use content from content.json to construct a dictionary containing ALL question data
