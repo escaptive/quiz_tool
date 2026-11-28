@@ -44,7 +44,7 @@ def add_confidence(current_confidence, streak):
         return new_value
 
 def main():
-
+    #ADDED COMMENT TO TEST STATE SAVED IN NEW BRANCH
     with open('content.json') as f:         #read content.json
         entries = json.load(f)              #use content from content.json to construct a dictionary containing ALL question data
 
