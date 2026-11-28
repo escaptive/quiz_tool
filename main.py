@@ -1,6 +1,7 @@
 import random
 import json
 from datetime import datetime
+from pathlib import Path
 
 def get_duration(last_tested):
     start = datetime.fromisoformat(last_tested)
@@ -47,6 +48,16 @@ def add_confidence(current_confidence, streak):
         return new_value
 
 def main():
+
+    files = {}
+
+    data_directory_filepath = Path(__file__).resolve().parent / "questions_data"
+    for file_path in sorted(data_directory_filepath.iterdir()):
+        files[file_path.name] = file_path
+
+    for key, value in files.items():
+        print(f'{key}: {value}')
+    '''
     running = True
     while running:
 
@@ -128,7 +139,7 @@ def main():
 
                 with open('content.json', 'w') as f:        #open content.json with write permission
                     json.dump(entries, f, indent=4)         #update content.json with new confidence, streak and timestamp values
-
+    '''
     print('goodbye!')
     
 if __name__ == "__main__":
