@@ -2,8 +2,6 @@ import random
 import json
 from datetime import datetime
 
-class ExitProgram(Exception):
-    pass
 def get_duration(last_tested):
     start = datetime.fromisoformat(last_tested)
     end = datetime.now()
