@@ -48,7 +48,7 @@ def add_confidence(current_confidence, streak):
         return new_value
 
 def main():
-
+    running = True
     directory_questions_data = Path(__file__).resolve().parent / "questions_data"
 
     files = {}
@@ -60,22 +60,19 @@ def main():
     print('please select topic/test bank', '\n')
     for file in files.items():
         print(f'{file[0]}. {file[1][1]}')
-    print('\n')
-
-    for key, value in files.items():
-        print('files contents ->', key, value[0], value[1])
     
     select_topic = None
     while select_topic not in topics_selection:
         select_topic = input()
-        if select_topic in topics_selection:
-            chosen_filepath = files[select_topic][0]
+        if select_topic == 'exit' or select_topic == 'EXIT':
+            running = False
             break
+        elif select_topic in topics_selection:
+            chosen_filepath = files[select_topic][0]
+            print(f'you have selected {files[select_topic][1]}', '\n')
         else:
             print("incorrect user input.")
     
-    '''
-    running = True
     while running:
 
         print(
@@ -100,7 +97,7 @@ def main():
 
         while running:
 
-            with open('content.json') as f:         #read content.json
+            with open(chosen_filepath) as f:         #read content.json
                 entries = json.load(f)              #use content from content.json to construct a dictionary containing ALL question data
 
             decayed = {}                            #create dict. populates -> question_title : confidence decayed by time since last tested
@@ -154,9 +151,9 @@ def main():
                     entries[key][7] = str(datetime.now())                                       #update time at which question was last tested i.e. now
                     print(f'confidence decreased from {old_confidence} to {new_confidence}')
 
-                with open('content.json', 'w') as f:        #open content.json with write permission
+                with open(chosen_filepath, 'w') as f:        #open content.json with write permission
                     json.dump(entries, f, indent=4)         #update content.json with new confidence, streak and timestamp values
-    '''
+
     print('goodbye!')
     
 if __name__ == "__main__":

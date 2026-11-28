@@ -1,0 +1,282 @@
+{
+    "tcp full name": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "what does tcp stand for?",
+        "transmission control protocol",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-29 00:55:55.832242"
+    ],
+    "udp full name": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "what does udp stand for?",
+        "user datagram protocol",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-29 00:56:02.080403"
+    ],
+    "ip full name": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "what does ip stand for?",
+        "internet protocol",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        5,
+        "2026-11-29 00:58:59.468635"
+    ],
+    "dhcp full name": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "what does dhcp stand for?",
+        "dynamic host configuration protocol",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-29 00:56:32.185065"
+    ],
+    "tftp full name": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "what does tftp stand for?",
+        "trivial file transfer protocol",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-29 00:56:41.737500"
+    ],
+    "https full name": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "what does https stand for?",
+        "hypertext transfer protocol secure",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-29 00:56:49.961466"
+    ],
+    "ssh full name": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "what does ssh stand for?",
+        "secure shell",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-29 00:56:53.041541"
+    ],
+    "tcp and udp carrier": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "what protocol carries tcp and udp traffic across the network?",
+        "ip",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-29 00:56:57.281676"
+    ],
+    "connection-oriented protocol": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "which protocol is connection-oriented, tcp or udp?",
+        "tcp",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-29 00:57:01.073801"
+    ],
+    "connectionless protocol": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "which protocol is connectionless, tcp or udp?",
+        "udp",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        5,
+        "2026-11-29 00:59:23.461233"
+    ],
+    "reliable protocol": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "which protocol is considered reliable, tcp or udp?",
+        "tcp",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-29 00:57:08.921982"
+    ],
+    "unreliable protocol": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "which protocol is considered unreliable, tcp or udp?",
+        "udp",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-29 00:57:28.866520"
+    ],
+    "delivery confirmation": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "which protocol uses acknowledgements, tcp or udp?",
+        "tcp",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-29 00:58:20.667711"
+    ],
+    "lost data recovery": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "which protocol retransmits lost or damaged data, tcp or udp?",
+        "tcp",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-29 00:54:19.933948"
+    ],
+    "flow control protocol": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "which protocol uses flow control, tcp or udp?",
+        "tcp",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-29 00:58:23.275700"
+    ],
+    "flow control meaning": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "what is flow control?\n1. the sender confirming that data was received\n2. the receiver telling the sender to speed up or slow down\n3. the sender resending lost or damaged data",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-29 00:58:32.243924"
+    ],
+    "faster protocol": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "which protocol is faster, tcp or udp?",
+        "udp",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-29 00:58:54.764505"
+    ],
+    "lower overhead protocol": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "which protocol has less overhead, tcp or udp?",
+        "udp",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-29 00:58:35.684126"
+    ],
+    "real-time traffic": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "which protocol do voip and real-time video use, tcp or udp?",
+        "udp",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-29 00:54:23.005934"
+    ],
+    "dhcp transport": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "which protocol does dhcp use, tcp or udp?",
+        "udp",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-29 00:54:28.638273"
+    ],
+    "tftp transport": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "which protocol does tftp use, tcp or udp?",
+        "udp",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        5,
+        "2026-11-29 00:59:07.828890"
+    ],
+    "secure protocol transport": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "which protocol do https and ssh use, tcp or udp?",
+        "tcp",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-29 00:54:32.814164"
+    ],
+    "port number purpose": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "what does a port number identify?\n1. the ip address of the device\n2. whether tcp or udp is used\n3. the application that receives the data",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-29 00:54:46.414578"
+    ],
+    "http port": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "what port does http use?",
+        "80",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-29 00:54:53.502768"
+    ],
+    "imap port": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "what port does imap use?",
+        "143",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        5,
+        "2026-11-29 00:59:14.109038"
+    ],
+    "port number range": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "what is the range of tcp and udp port numbers?\n1. 0 to 255\n2. 0 to 1023\n3. 0 to 65535",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-29 00:58:45.244357"
+    ],
+    "dhcp purpose": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "what does dhcp do?\n1. automatically assigns ip addresses\n2. translates domain names into ip addresses\n3. transfers small files across the network",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-29 00:55:12.919142"
+    ],
+    "accuracy over speed": [
+        "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
+        "which protocol is used when receiving the right data matters more than speed?",
+        "tcp",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-29 00:55:46.391980"
+    ]
+}

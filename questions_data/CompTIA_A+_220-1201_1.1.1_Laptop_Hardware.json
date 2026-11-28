@@ -1,0 +1,202 @@
+{
+    "laptop battery types": [
+        "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
+        "what are the two common laptop battery types?\n1. alkaline and lead acid\n2. zinc carbon and lead acid\n3. lithium ion and lithium ion polymer",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "swappable battery": [
+        "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
+        "which laptop battery can be removed and swapped easily, modular or built-in?",
+        "modular",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "single faulty key": [
+        "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
+        "what can you replace if only one laptop key is faulty?",
+        "keycap",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "laptop memory type": [
+        "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
+        "what memory form factor do laptops use?",
+        "sodimm",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-11-29 01:08:54.995729"
+    ],
+    "sodimm full name": [
+        "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
+        "what does sodimm stand for?",
+        "small outline dual in-line memory module",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "laptop drive size": [
+        "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
+        "what hard drive form factor do laptops commonly use?",
+        "2.5-inch",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "ssd full name": [
+        "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
+        "what does ssd stand for?",
+        "solid state drive",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-11-29 01:09:17.829963"
+    ],
+    "faster drive type": [
+        "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
+        "which drive type is faster, hdd or ssd?",
+        "ssd",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-29 01:09:05.308419"
+    ],
+    "ssd durability": [
+        "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
+        "why are ssds more durable than hdds?\n1. they have no moving parts\n2. they have larger platters\n3. they spin at a higher speed",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "small ssd form factor": [
+        "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
+        "what small form factor do newer laptop ssds use?",
+        "m.2",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "wireless card antenna count": [
+        "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
+        "how many antenna wires connect to an 802.11 wireless card?",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-11-29 01:07:43.970304"
+    ],
+    "wi-fi antenna location": [
+        "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
+        "which part of a laptop contains the wi-fi antenna?",
+        "display",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-29 01:07:58.484063"
+    ],
+    "bluetooth network type": [
+        "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
+        "what type of network does bluetooth use?",
+        "personal area network",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "biometric method": [
+        "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
+        "which of these is a biometric authentication method?\n1. pin\n2. fingerprint\n3. password",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "nfc full name": [
+        "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
+        "what does nfc stand for?",
+        "near field communication",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "shorter range technology": [
+        "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
+        "which has a shorter range, bluetooth or nfc?",
+        "nfc",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "nfc common use": [
+        "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
+        "what is nfc commonly used for?",
+        "payments",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "webcam location": [
+        "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
+        "where is a laptop webcam usually located?",
+        "top center",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-29 01:09:24.740532"
+    ],
+    "microphone location": [
+        "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
+        "where are laptop microphones often located?",
+        "beside the webcam",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-11-29 01:09:01.365655"
+    ],
+    "before replacing hardware": [
+        "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
+        "what should you check before replacing laptop hardware?",
+        "manufacturer documentation",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ]
+}
