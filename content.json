@@ -1,0 +1,22 @@
+{
+    "print function": [
+        "python - print",
+        "questions/1.1_print_function.txt",
+        "print('hello you big dum dum')",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-27 23:06:22.609332"
+    ],
+    "f strings": [
+        "python - f strings",
+        "questions/1.2_f_strings.txt",
+        "print(f'{name} is {state}')",
+        "_no explanation_",
+        "_no notes_",
+        7,
+        1,
+        "2026-11-28 10:35:32.901553"
+    ]
+}

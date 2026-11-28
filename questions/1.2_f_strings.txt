@@ -1,0 +1,4 @@
+name = john
+state = dead
+
+using an f-string, write a print function that prints 'john is dead'
