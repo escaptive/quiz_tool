@@ -49,14 +49,31 @@ def add_confidence(current_confidence, streak):
 
 def main():
 
-    files = {}
+    directory_questions_data = Path(__file__).resolve().parent / "questions_data"
 
-    data_directory_filepath = Path(__file__).resolve().parent / "questions_data"
-    for file_path in sorted(data_directory_filepath.iterdir()):
-        files[file_path.name] = file_path
+    files = {}
+    topics_selection = []
+    for i, p in enumerate(sorted(directory_questions_data.iterdir())):
+        files[str(i+1)] = [p, p.name]
+        topics_selection.append(str(i+1))
+
+    print('please select topic/test bank', '\n')
+    for file in files.items():
+        print(f'{file[0]}. {file[1][1]}')
+    print('\n')
 
     for key, value in files.items():
-        print(f'{key}: {value}')
+        print('files contents ->', key, value[0], value[1])
+    
+    select_topic = None
+    while select_topic not in topics_selection:
+        select_topic = input()
+        if select_topic in topics_selection:
+            chosen_filepath = files[select_topic][0]
+            break
+        else:
+            print("incorrect user input.")
+    
     '''
     running = True
     while running:
