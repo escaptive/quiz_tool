@@ -2,13 +2,16 @@ import random
 import json
 from datetime import datetime
 
+def get_duration(last_tested):
+    start = datetime.fromisoformat(last_tested)
+    end = datetime.now()
+    hours = (end - start).total_seconds() / 3600
+    return round(hours, 4)
 def get_current_confidence(old_confidence, last_tested):
     if last_tested == None:
         return old_confidence
     else:
-        start = datetime.fromisoformat(last_tested)
-        end = datetime.now()
-        hours = (end - start).total_seconds() / 3600
+        hours = get_duration(last_tested)
         new_value = 0
         if hours < 4:
             new_value = 0
@@ -44,21 +47,39 @@ def add_confidence(current_confidence, streak):
         return new_value
 
 def main():
-    #ADDED COMMENT TO TEST STATE SAVED IN NEW BRANCH
+
+    print(
+        'please select test mode', '\n',
+        '1. standard', '\n',
+        '2. least confident', '\n',
+        '3. last tested', '\n'
+        )
+
+    mode = int(input())
+
     with open('content.json') as f:         #read content.json
         entries = json.load(f)              #use content from content.json to construct a dictionary containing ALL question data
 
-    decayed = {}                            #create dict that populates with question : confidence decayed by time since last tested
+    decayed = {}                            #create dict. populates -> question_title : confidence decayed by time since last tested
+    last_tested = {}                        #create dict. populates -> question_titke : last tested 
 
     for title, data in entries.items():                             #iterate over question_title : data for each question
         decayed[title] = get_current_confidence(data[5], data[7])   #calculate and update decayed dictionary with decayed confidence
+        last_tested[title] = get_duration(data[7])                  #calculate no. of hours question is last tested, update last_tested 
 
-    titles = list(decayed)
-    weights = [11 - decayed[t] for t in titles]  
-    #key = random.choices(titles, weights=weights)[0]       ###comment this code for DEBUG
-    key = 'f strings'                                  ###un-comment this line for DEBUG i.e. test a specific question instead of choosing one at random
-    
-    
+    if mode == 1:                                                                           #MODE 1: TEST AT RANDOM, WITH A BIAS TOWARD LOW CONFIDENCE QUESTIONS
+        titles = list(decayed)                                                                  #creates list of question_titles
+        weights = [11 - decayed[t] for t in titles]                                             #creates list of weights for teach question_title
+        key = random.choices(titles, weights=weights)[0]                                        #chooses question_title at random, biased toward lower confidence questions                                                                       
+    elif mode == 2:                                                                         #MODE 2: TEST LEAST CONFIDENT QUESTIONS FIRST
+        titles = dict(sorted(decayed.items(), key=lambda item: item[1]))                        #sorts decayed by confidence from lowest to highest
+        key = list(titles)[0]                                                                   #retrives first question_title i.e. question_title with lowest confidence
+    elif mode == 3:                                                                         #MODE 3: TEST QUESTIONS BASED ON WHEN THEY WERE LAST TESTED
+        titles = dict(sorted(last_tested.items(), key=lambda item: item[1], reverse=True))      #sorts last_decayed by no. of hours since last tested from high to low
+        key = list(titles)[0]                                                                   #retrives first question_title i.e. question_title that was tested least recently
+
+    #key = 'f strings'                                       ###un-comment this line for DEBUG i.e. test a specific question instead of choosing one at random
+
     old_confidence = decayed[key]
     old_streak = entries[key][6]
 
@@ -69,27 +90,27 @@ def main():
         question = entries[key][1]                      #stores content of .txt file in question variable             
     print(question, '\n')                               #prints question and a new line
 
-    submission = input()                                
+    submission = input()                                                        #user submits their answer                                
 
     if submission == entries[key][2]:                                           #if user submission matches answer, CORRECT
         print('\n' + "correct!")
-        new_streak = old_streak + 1                                             #update streak
-        new_confidence = add_confidence(old_confidence, new_streak)             #calculate confidence
-        entries[key][5] = new_confidence                                        #update confidence
-        entries[key][6] = new_streak                                            #update streak
-        entries[key][7] = str(datetime.now())
+        new_streak = old_streak + 1                                                 #update streak
+        new_confidence = add_confidence(old_confidence, new_streak)                 #calculate confidence
+        entries[key][5] = new_confidence                                            #update confidence
+        entries[key][6] = new_streak                                                #update streak
+        entries[key][7] = str(datetime.now())                                       #update time at which question was last tested i.e. now
         print(f'confidence increased from {old_confidence} to {new_confidence}')
         print(f'streak is now {new_streak} \n')
     else:                                                                       #if user submission does NOT match answer, WRONG
-        print('\n' + "wrong! The answer is:", entries[key][2], '\n')            #inform incorrect answer given. Provide correct answer
+        print('\n' + "wrong! The answer is:", entries[key][2], '\n')                #inform incorrect answer given. Provide correct answer
         new_confidence = subtract_confidence(old_confidence)
-        entries[key][5] = new_confidence                                        #update confidence
-        entries[key][6] = 0                                                     #update streak
-        entries[key][7] = str(datetime.now())
+        entries[key][5] = new_confidence                                            #update confidence
+        entries[key][6] = 0                                                         #update streak
+        entries[key][7] = str(datetime.now())                                       #update time at which question was last tested i.e. now
         print(f'confidence decreased from {old_confidence} to {new_confidence}')
 
-    with open('content.json', 'w') as f:    #update content.json with new confidence and streak values
-        json.dump(entries, f, indent=4)
+    with open('content.json', 'w') as f:        #open content.json with write permission
+        json.dump(entries, f, indent=4)         #update content.json with new confidence, streak and timestamp values
     
 if __name__ == "__main__":
     main()

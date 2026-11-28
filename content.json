@@ -5,9 +5,9 @@
         "print('hello you big dum dum')",
         "_no explanation_",
         "_no notes_",
-        6,
-        3,
-        "2026-11-27 23:06:22.609332"
+        10,
+        2,
+        "2026-11-28 12:32:40.368905"
     ],
     "f strings": [
         "python - f strings",
@@ -15,8 +15,18 @@
         "print(f'{name} is {state}')",
         "_no explanation_",
         "_no notes_",
-        7,
-        1,
-        "2026-11-28 10:35:32.901553"
+        10,
+        3,
+        "2026-11-28 12:32:23.244787"
+    ],
+    "addition": [
+        "python - math",
+        "in a single line of code, using math expressions, print the sum of 5 and 3",
+        "print(5 + 3)",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-28 12:32:03.796025"
     ]
 }
