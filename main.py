@@ -1,18 +1,17 @@
-import random
-import json
+import random, json, sys
 from datetime import datetime
 from pathlib import Path
 
-def get_duration(last_tested):
-    start = datetime.fromisoformat(last_tested)
+def get_duration(hours_since_last_test):
+    start = datetime.fromisoformat(hours_since_last_test)
     end = datetime.now()
     hours = (end - start).total_seconds() / 3600
     return round(hours, 4)
-def get_current_confidence(old_confidence, last_tested):
-    if last_tested == None:
+def get_current_confidence(old_confidence, hours_since_last_test):
+    if hours_since_last_test == None:
         return old_confidence
     else:
-        hours = get_duration(last_tested)
+        hours = get_duration(hours_since_last_test)
         new_value = 0
         if hours < 4:
             new_value = 0
@@ -46,34 +45,40 @@ def add_confidence(current_confidence, streak):
         return 10
     else:
         return new_value
+def exit_program_1():
+    print('goodbye drongo')
+    sys.exit()
 
 def main():
-    running = True
+    
     directory_questions_data = Path(__file__).resolve().parent / "questions_data"
 
-    files = {}
-    topics_selection = []
-    for i, p in enumerate(sorted(directory_questions_data.iterdir())):
-        files[str(i+1)] = [p, p.name]
-        topics_selection.append(str(i+1))
+    paths_and_file_titles = {}
+    topics = []
+    for i, file_path in enumerate(sorted(directory_questions_data.iterdir())):
+        paths_and_file_titles[str(i+1)] = [file_path, file_path.name]
+        topics.append(str(i+1))
 
     print('please select topic/test bank', '\n')
-    for file in files.items():
+    for file in paths_and_file_titles.items():
         print(f'{file[0]}. {file[1][1]}')
     
-    select_topic = None
-    while select_topic not in topics_selection:
-        select_topic = input()
-        if select_topic == 'exit' or select_topic == 'EXIT':
-            running = False
-            break
-        elif select_topic in topics_selection:
-            chosen_filepath = files[select_topic][0]
-            print(f'you have selected {files[select_topic][1]}', '\n')
-        else:
-            print("incorrect user input.")
+    topic_selection = None
+    error_msg_1 = "incorrect user input."
+    while topic_selection not in topics:
+        try:
+            topic_selection = input()
+            if topic_selection == 'exit' or topic_selection == 'EXIT':
+                exit_program_1()
+            elif topic_selection in topics:
+                chosen_filepath = paths_and_file_titles[topic_selection][0]
+                print(f'you have selected {paths_and_file_titles[topic_selection][1]}', '\n')
+            else:
+                print(error_msg_1)
+        except Exception:
+            print(error_msg_1)
     
-    while running:
+    while True:
 
         print(
             'please select test mode: [TYPE 1, 2 OR 3]', '\n',
@@ -82,40 +87,40 @@ def main():
             '3. prioritize time since last tested', '\n'
             )
 
-        mode = None                                                     #USER MODE SELECT
+        mode_selection = None                                                     #USER MODE SELECT
         valid_modes = ['1', '2', '3', 'exit', 'EXIT']
-        error_msg = 'incorrect user input. please select 1, 2 or 3'
-        while mode not in valid_modes:                                  
+        error_msg_2 = 'incorrect user input. please select 1, 2 or 3'
+        while mode_selection not in valid_modes:                                  
             try:                                                        
-                mode = input()                                          #user select mode(convert input to int)
-                if mode == 'exit' or mode == 'EXIT':
-                    running = False
-                elif mode not in valid_modes:                           #check if user input is correct
-                        print(error_msg)                                #return error
+                mode_selection = input()                                          #user select mode_selection(convert input to int)
+                if mode_selection == 'exit' or mode_selection == 'EXIT':
+                    exit_program_1()
+                elif mode_selection not in valid_modes:                           #check if user input is correct
+                        print(error_msg_2)                                #return error
             except Exception:                                           #if user does not submitt a number, cannot be converted to int
-                print(error_msg)                                        #return error
+                print(error_msg_2)                                        #return error
 
-        while running:
+        while True:
 
             with open(chosen_filepath) as f:         #read content.json
                 entries = json.load(f)              #use content from content.json to construct a dictionary containing ALL question data
 
             decayed = {}                            #create dict. populates -> question_title : confidence decayed by time since last tested
-            last_tested = {}                        #create dict. populates -> question_titke : last tested 
+            hours_since_last_test = {}                        #create dict. populates -> question_titke : last tested 
 
             for title, data in entries.items():                             #iterate over question_title : data for each question
                 decayed[title] = get_current_confidence(data[5], data[7])   #calculate and update decayed dictionary with decayed confidence
-                last_tested[title] = get_duration(data[7])                  #calculate no. of hours question is last tested, update last_tested 
+                hours_since_last_test[title] = get_duration(data[7])                  #calculate no. of hours question is last tested, update hours_since_last_test 
 
-            if mode == '1':                                                                           #MODE 1: TEST AT RANDOM, WITH A BIAS TOWARD LOW CONFIDENCE QUESTIONS
+            if mode_selection == '1':                                                                           #MODE 1: TEST AT RANDOM, WITH A BIAS TOWARD LOW CONFIDENCE QUESTIONS
                 titles = list(decayed)                                                                  #creates list of question_titles
                 weights = [11 - decayed[t] for t in titles]                                             #creates list of weights for teach question_title
                 key = random.choices(titles, weights=weights)[0]                                        #chooses question_title at random, biased toward lower confidence questions                                                                       
-            elif mode == '2':                                                                         #MODE 2: TEST LEAST CONFIDENT QUESTIONS FIRST
+            elif mode_selection == '2':                                                                         #MODE 2: TEST LEAST CONFIDENT QUESTIONS FIRST
                 titles = dict(sorted(decayed.items(), key=lambda item: item[1]))                        #sorts decayed by confidence from lowest to highest
                 key = list(titles)[0]                                                                   #retrives first question_title i.e. question_title with lowest confidence
-            elif mode == '3':                                                                         #MODE 3: TEST QUESTIONS BASED ON WHEN THEY WERE LAST TESTED
-                titles = dict(sorted(last_tested.items(), key=lambda item: item[1], reverse=True))      #sorts last_decayed by no. of hours since last tested from high to low
+            elif mode_selection == '3':                                                                         #MODE 3: TEST QUESTIONS BASED ON WHEN THEY WERE LAST TESTED
+                titles = dict(sorted(hours_since_last_test.items(), key=lambda item: item[1], reverse=True))      #sorts last_decayed by no. of hours since last tested from high to low
                 key = list(titles)[0]                                                                   #retrives first question_title i.e. question_title that was tested least recently
 
             #key = 'f strings'                                       ###un-comment this line for DEBUG i.e. test a specific question instead of choosing one at random
@@ -132,7 +137,7 @@ def main():
 
             submission = input()                                                            #user submits their answer                                
             if submission == 'exit' or submission == 'EXIT':
-                running = False
+                exit_program_1()
             else:
                 if submission == entries[key][2]:                                           #if user submission matches answer, CORRECT
                     print('\n' + "correct!")
@@ -153,8 +158,6 @@ def main():
 
                 with open(chosen_filepath, 'w') as f:        #open content.json with write permission
                     json.dump(entries, f, indent=4)         #update content.json with new confidence, streak and timestamp values
-
-    print('goodbye!')
     
 if __name__ == "__main__":
     main()
