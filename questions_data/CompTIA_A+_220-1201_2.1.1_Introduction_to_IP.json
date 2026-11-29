@@ -66,8 +66,8 @@
         "_no explanation_",
         "_no notes_",
         10,
-        6,
-        "2026-11-29 14:20:23.577697"
+        7,
+        "2026-11-29 22:09:40.498042"
     ],
     "tcp and udp carrier": [
         "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
@@ -75,9 +75,9 @@
         "ip",
         "_no explanation_",
         "_no notes_",
-        10,
         6,
-        "2026-11-29 17:41:22.806116"
+        0,
+        "2026-11-29 22:13:47.511665"
     ],
     "connection-oriented protocol": [
         "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
@@ -86,8 +86,8 @@
         "_no explanation_",
         "_no notes_",
         10,
-        11,
-        "2026-11-29 17:37:39.438073"
+        12,
+        "2026-11-29 21:59:03.376049"
     ],
     "connectionless protocol": [
         "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
@@ -96,8 +96,8 @@
         "_no explanation_",
         "_no notes_",
         10,
-        6,
-        "2026-11-29 13:28:11.374367"
+        7,
+        "2026-11-29 22:06:58.432043"
     ],
     "reliable protocol": [
         "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
@@ -106,8 +106,8 @@
         "_no explanation_",
         "_no notes_",
         10,
-        5,
-        "2026-11-29 14:06:09.567932"
+        6,
+        "2026-11-29 22:05:59.487623"
     ],
     "unreliable protocol": [
         "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
@@ -126,8 +126,8 @@
         "_no explanation_",
         "_no notes_",
         10,
-        6,
-        "2026-11-29 13:29:58.190554"
+        7,
+        "2026-11-29 22:01:03.799494"
     ],
     "lost data recovery": [
         "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
@@ -166,8 +166,8 @@
         "_no explanation_",
         "_no notes_",
         10,
-        5,
-        "2026-11-29 13:30:01.790579"
+        6,
+        "2026-11-29 22:07:50.831706"
     ],
     "lower overhead protocol": [
         "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
@@ -176,8 +176,8 @@
         "_no explanation_",
         "_no notes_",
         10,
-        5,
-        "2026-11-29 13:32:15.158515"
+        6,
+        "2026-11-29 22:01:01.343371"
     ],
     "real-time traffic": [
         "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
@@ -185,9 +185,9 @@
         "udp",
         "_no explanation_",
         "_no notes_",
-        7,
-        1,
-        "2026-11-29 21:22:12.390296"
+        10,
+        3,
+        "2026-11-29 22:14:22.319921"
     ],
     "dhcp transport": [
         "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
@@ -206,8 +206,8 @@
         "_no explanation_",
         "_no notes_",
         10,
-        8,
-        "2026-11-29 17:35:54.678152"
+        9,
+        "2026-11-29 22:14:26.720217"
     ],
     "secure protocol transport": [
         "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
@@ -236,8 +236,8 @@
         "_no explanation_",
         "_no notes_",
         10,
-        6,
-        "2026-11-29 13:31:55.646364"
+        7,
+        "2026-11-29 22:06:48.559477"
     ],
     "imap port": [
         "Introduction to IP - CompTIA A+ 220-1201 - 2.1",
@@ -276,7 +276,7 @@
         "_no explanation_",
         "_no notes_",
         10,
-        6,
-        "2026-11-29 17:29:47.981949"
+        7,
+        "2026-11-29 22:16:47.935994"
     ]
 }

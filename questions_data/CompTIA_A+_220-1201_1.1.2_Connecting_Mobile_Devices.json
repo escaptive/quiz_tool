@@ -1,0 +1,182 @@
+{
+    "usb full name": [
+        "Connecting Mobile Devices - CompTIA A+ 220-1201 - 1.2",
+        "what does usb stand for?",
+        "universal serial bus",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-30 00:40:37.286955"
+    ],
+    "nfc full name": [
+        "Connecting Mobile Devices - CompTIA A+ 220-1201 - 1.2",
+        "what does nfc stand for?",
+        "near field communication",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        5,
+        "2026-11-30 00:40:43.406984"
+    ],
+    "pan full name": [
+        "Connecting Mobile Devices - CompTIA A+ 220-1201 - 1.2",
+        "what does pan stand for?",
+        "personal area network",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 00:41:15.174981"
+    ],
+    "usb-c pin count": [
+        "Connecting Mobile Devices - CompTIA A+ 220-1201 - 1.2",
+        "how many pins does a usb-c connector have?",
+        "24",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 00:39:28.412950"
+    ],
+    "lightning pin count": [
+        "Connecting Mobile Devices - CompTIA A+ 220-1201 - 1.2",
+        "how many pins does a lightning connector have?",
+        "8",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-30 00:41:22.637254"
+    ],
+    "lightning maker": [
+        "Connecting Mobile Devices - CompTIA A+ 220-1201 - 1.2",
+        "which company makes the lightning connector?",
+        "apple",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 00:41:38.133194"
+    ],
+    "lightning replacement": [
+        "Connecting Mobile Devices - CompTIA A+ 220-1201 - 1.2",
+        "which connector is replacing lightning on newer apple devices?",
+        "usb-c",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 00:40:31.525631"
+    ],
+    "any-orientation usb connector": [
+        "Connecting Mobile Devices - CompTIA A+ 220-1201 - 1.2",
+        "which usb connector can be plugged in any orientation?",
+        "usb-c",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-11-30 00:41:43.749218"
+    ],
+    "nfc access control": [
+        "Connecting Mobile Devices - CompTIA A+ 220-1201 - 1.2",
+        "what can an nfc phone replace when entering a secured door?",
+        "access card",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-11-30 00:15:38.502468"
+    ],
+    "nfc common uses": [
+        "Connecting Mobile Devices - CompTIA A+ 220-1201 - 1.2",
+        "which of these is a common use for nfc?\n1. streaming hd video\n2. making contactless payments\n3. connecting to a wired network",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 00:16:09.996632"
+    ],
+    "nfc range": [
+        "Connecting Mobile Devices - CompTIA A+ 220-1201 - 1.2",
+        "what is the typical range of nfc devices?\n1. about 100 meters\n2. about 10 meters\n3. a few centimeters",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-30 00:40:06.205028"
+    ],
+    "many device sharing": [
+        "Connecting Mobile Devices - CompTIA A+ 220-1201 - 1.2",
+        "what is it called when a phone shares its internet with many devices?\n1. hotspot\n2. pairing\n3. tethering",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-30 00:41:06.829837"
+    ],
+    "tethering connection type": [
+        "Connecting Mobile Devices - CompTIA A+ 220-1201 - 1.2",
+        "true or false: tethering always involves a wired connection between the phone and the device\n1. true\n2. false",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 00:41:46.701107"
+    ],
+    "older usb plugs": [
+        "Connecting Mobile Devices - CompTIA A+ 220-1201 - 1.2",
+        "which usb plug types were common on older mobile devices?\n1. mini and micro\n2. usb-c and lightning\n3. hdmi and displayport",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 00:41:52.653181"
+    ],
+    "usb-c extra signal": [
+        "Connecting Mobile Devices - CompTIA A+ 220-1201 - 1.2",
+        "besides data, which signal can usb-c carry?\n1. cellular voice\n2. infrared\n3. video",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 00:41:56.997066"
+    ],
+    "reversible connector": [
+        "Connecting Mobile Devices - CompTIA A+ 220-1201 - 1.2",
+        "which connector can be inserted either way up?\n1. micro usb\n2. lightning\n3. mini usb",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 00:42:24.237095"
+    ],
+    "lightning devices": [
+        "Connecting Mobile Devices - CompTIA A+ 220-1201 - 1.2",
+        "which devices commonly use the lightning connector?\n1. iphones and ipads\n2. android phones\n3. windows laptops",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 00:43:15.372973"
+    ],
+    "bluetooth device": [
+        "Connecting Mobile Devices - CompTIA A+ 220-1201 - 1.2",
+        "which device commonly connects using bluetooth?\n1. wi-fi router\n2. wireless headset\n3. wired monitor",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 00:43:26.381200"
+    ]
+}

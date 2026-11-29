@@ -5,9 +5,9 @@
         "3",
         "_no explanation_",
         "_no notes_",
-        0,
-        0,
-        "2026-11-28 22:59:00.958913"
+        3,
+        2,
+        "2026-11-29 23:14:33.722190"
     ],
     "swappable battery": [
         "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
@@ -15,9 +15,9 @@
         "modular",
         "_no explanation_",
         "_no notes_",
-        0,
-        0,
-        "2026-11-28 22:59:00.958913"
+        3,
+        2,
+        "2026-11-29 23:14:39.514189"
     ],
     "single faulty key": [
         "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
@@ -25,9 +25,9 @@
         "keycap",
         "_no explanation_",
         "_no notes_",
-        0,
-        0,
-        "2026-11-28 22:59:00.958913"
+        1,
+        1,
+        "2026-11-29 23:07:25.346000"
     ],
     "laptop memory type": [
         "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
@@ -37,7 +37,7 @@
         "_no notes_",
         1,
         1,
-        "2026-11-29 01:08:54.995729"
+        "2026-11-29 23:07:36.002305"
     ],
     "sodimm full name": [
         "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
@@ -45,9 +45,9 @@
         "small outline dual in-line memory module",
         "_no explanation_",
         "_no notes_",
-        0,
-        0,
-        "2026-11-28 22:59:00.958913"
+        1,
+        1,
+        "2026-11-29 23:08:18.268917"
     ],
     "laptop drive size": [
         "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
@@ -55,9 +55,9 @@
         "2.5-inch",
         "_no explanation_",
         "_no notes_",
-        0,
-        0,
-        "2026-11-28 22:59:00.958913"
+        1,
+        1,
+        "2026-11-29 23:09:19.340553"
     ],
     "ssd full name": [
         "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
@@ -65,9 +65,9 @@
         "solid state drive",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-11-29 01:09:17.829963"
+        1,
+        1,
+        "2026-11-29 23:09:27.187894"
     ],
     "faster drive type": [
         "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
@@ -75,9 +75,9 @@
         "ssd",
         "_no explanation_",
         "_no notes_",
-        0,
-        0,
-        "2026-11-29 01:09:05.308419"
+        1,
+        1,
+        "2026-11-29 23:09:33.306040"
     ],
     "ssd durability": [
         "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
@@ -85,9 +85,9 @@
         "1",
         "_no explanation_",
         "_no notes_",
-        0,
-        0,
-        "2026-11-28 22:59:00.958913"
+        1,
+        1,
+        "2026-11-29 23:09:39.721833"
     ],
     "small ssd form factor": [
         "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
@@ -95,9 +95,9 @@
         "m.2",
         "_no explanation_",
         "_no notes_",
-        0,
-        0,
-        "2026-11-28 22:59:00.958913"
+        1,
+        1,
+        "2026-11-29 23:09:50.554105"
     ],
     "wireless card antenna count": [
         "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
@@ -107,27 +107,27 @@
         "_no notes_",
         1,
         1,
-        "2026-11-29 01:07:43.970304"
+        "2026-11-29 23:09:55.345679"
     ],
     "wi-fi antenna location": [
         "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
-        "which part of a laptop contains the wi-fi antenna?",
-        "display",
+        "which part of a laptop contains the wi-fi antenna?\n1. the keyboard base\n2. the display\n3. the battery bay",
+        "2",
         "_no explanation_",
         "_no notes_",
-        0,
-        0,
-        "2026-11-29 01:07:58.484063"
+        1,
+        1,
+        "2026-11-29 23:10:24.113778"
     ],
     "bluetooth network type": [
         "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
-        "what type of network does bluetooth use?",
-        "personal area network",
+        "what type of network does bluetooth use?\n1. local area network\n2. wide area network\n3. personal area network",
+        "3",
         "_no explanation_",
         "_no notes_",
-        0,
-        0,
-        "2026-11-28 22:59:00.958913"
+        1,
+        1,
+        "2026-11-29 23:10:27.521773"
     ],
     "biometric method": [
         "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
@@ -135,9 +135,9 @@
         "2",
         "_no explanation_",
         "_no notes_",
-        0,
-        0,
-        "2026-11-28 22:59:00.958913"
+        1,
+        1,
+        "2026-11-29 23:10:42.473844"
     ],
     "nfc full name": [
         "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
@@ -145,9 +145,9 @@
         "near field communication",
         "_no explanation_",
         "_no notes_",
-        0,
-        0,
-        "2026-11-28 22:59:00.958913"
+        1,
+        1,
+        "2026-11-29 23:10:54.467984"
     ],
     "shorter range technology": [
         "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
@@ -155,48 +155,48 @@
         "nfc",
         "_no explanation_",
         "_no notes_",
-        0,
-        0,
-        "2026-11-28 22:59:00.958913"
+        1,
+        1,
+        "2026-11-29 23:10:59.786013"
     ],
     "nfc common use": [
         "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
-        "what is nfc commonly used for?",
-        "payments",
-        "_no explanation_",
-        "_no notes_",
-        0,
-        0,
-        "2026-11-28 22:59:00.958913"
-    ],
-    "webcam location": [
-        "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
-        "where is a laptop webcam usually located?",
-        "top center",
-        "_no explanation_",
-        "_no notes_",
-        0,
-        0,
-        "2026-11-29 01:09:24.740532"
-    ],
-    "microphone location": [
-        "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
-        "where are laptop microphones often located?",
-        "beside the webcam",
+        "what is nfc commonly used for?\n1. making contactless payments\n2. transferring large files over long distances\n3. connecting a laptop to a wired network",
+        "1",
         "_no explanation_",
         "_no notes_",
         1,
         1,
-        "2026-11-29 01:09:01.365655"
+        "2026-11-29 23:11:09.066111"
     ],
-    "before replacing hardware": [
+    "webcam placement": [
         "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
-        "what should you check before replacing laptop hardware?",
-        "manufacturer documentation",
+        "on a typical laptop, where is the built-in webcam usually located?\n1. bottom center of the screen\n2. beside the touchpad\n3. top center of the screen",
+        "3",
         "_no explanation_",
         "_no notes_",
-        0,
-        0,
-        "2026-11-28 22:59:00.958913"
+        1,
+        1,
+        "2026-11-29 23:11:18.379934"
+    ],
+    "microphone placement": [
+        "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
+        "where are a laptop's built-in microphones often placed in relation to the webcam?\n1. both sides of the webcam\n2. inside the hinges\n3. back of the display lid",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-11-29 23:12:08.186271"
+    ],
+    "why follow manufacturer instructions": [
+        "Laptop Hardware - CompTIA A+ 220-1201 - 1.1",
+        "why should you follow the manufacturer's instructions when replacing laptop parts?\n1. all laptops use identical parts\n2. models use different internal components\n3. it only matters under warranty",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-11-29 23:14:24.458094"
     ]
 }
