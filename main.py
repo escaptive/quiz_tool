@@ -34,9 +34,18 @@ def subtract_confidence(current_confidence):
     return max(current_confidence - 3, 0)
 def add_confidence(current_confidence, streak):
     return min(current_confidence + streak, 10)
+def print_report(session_stats):
+    rate = int(round((session_stats['correct']/session_stats['questions completed'])*100, 0))
+    print(
+        '\nthanks for using quiz tool\n',
+        f'{session_stats['questions completed']} questions completed\n',
+        f'{session_stats['correct']} right\n',
+        f'{session_stats['incorrect']} wrong\n',
+        f'{rate}% rate'
+    )
 def exit_program(session_stats):
     if session_stats['questions completed'] > 0:
-        print(session_stats)
+        print_report(session_stats)
         print('goodbye drongo')
     else:
         print("you didn't even do anything dickhead")
