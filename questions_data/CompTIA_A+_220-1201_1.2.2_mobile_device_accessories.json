@@ -1,0 +1,192 @@
+{
+    "stylus connection": [
+        "Mobile Device Accessories - CompTIA A+ 220-1201 - 1.2",
+        "how does a stylus usually connect to a tablet?",
+        "bluetooth",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-11-30 14:32:48.872542"
+    ],
+    "stylus pressure feature": [
+        "Mobile Device Accessories - CompTIA A+ 220-1201 - 1.2",
+        "which stylus feature responds to how hard you press?\n1. tilt detection\n2. palm detection\n3. pressure sensitivity\n4. haptic feedback",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 14:23:55.728158"
+    ],
+    "stylus compatibility": [
+        "Mobile Device Accessories - CompTIA A+ 220-1201 - 1.2",
+        "true or false: any stylus works with any tablet\n1. true\n2. false",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-30 14:30:19.352346"
+    ],
+    "wired headset connections": [
+        "Mobile Device Accessories - CompTIA A+ 220-1201 - 1.2",
+        "which connections do wired headsets commonly use?\n1. hdmi or displayport\n2. usb or audio jack\n3. sata or m.2\n4. ethernet or fiber",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-30 14:32:12.072570"
+    ],
+    "audio jack size": [
+        "Mobile Device Accessories - CompTIA A+ 220-1201 - 1.2",
+        "what size is a common analog audio jack?",
+        "3.5 mm",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "headset audio type": [
+        "Mobile Device Accessories - CompTIA A+ 220-1201 - 1.2",
+        "what does a headset provide?\n1. audio output only\n2. audio input only\n3. video input and output\n4. audio input and output",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-30 14:32:52.832604"
+    ],
+    "wireless headset connection": [
+        "Mobile Device Accessories - CompTIA A+ 220-1201 - 1.2",
+        "how do most wireless headsets connect to a phone?",
+        "bluetooth",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-11-30 14:30:16.256502"
+    ],
+    "wireless speaker connection": [
+        "Mobile Device Accessories - CompTIA A+ 220-1201 - 1.2",
+        "which technology do portable wireless speakers usually use with a phone?\n1. bluetooth\n2. infrared\n3. cellular\n4. ethernet",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-30 14:33:40.248673"
+    ],
+    "external webcam connection": [
+        "Mobile Device Accessories - CompTIA A+ 220-1201 - 1.2",
+        "how do external webcams usually connect to a computer?",
+        "usb",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-11-30 14:30:29.129046"
+    ],
+    "docking station expansion": [
+        "Mobile Device Accessories - CompTIA A+ 220-1201 - 1.2",
+        "which laptop accessory can accept full-size expansion cards?\n1. port replicator\n2. trackpad\n3. drawing pad\n4. docking station",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-11-30 14:27:22.784058"
+    ],
+    "docking station benefit": [
+        "Mobile Device Accessories - CompTIA A+ 220-1201 - 1.2",
+        "what is the main benefit of a docking station?\n1. stronger wi-fi signal\n2. longer battery life\n3. quick connect and disconnect\n4. faster processor",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-30 14:30:32.408339"
+    ],
+    "port replicator limits": [
+        "Mobile Device Accessories - CompTIA A+ 220-1201 - 1.2",
+        "which accessory adds ports to a laptop without expansion card support?\n1. port replicator\n2. docking station\n3. stylus\n4. drawing pad",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-30 14:33:44.992644"
+    ],
+    "port replicator portability": [
+        "Mobile Device Accessories - CompTIA A+ 220-1201 - 1.2",
+        "how is a port replicator different from a docking station?\n1. it accepts full-size expansion cards\n2. it is made only for desktops\n3. it is smaller and more portable\n4. it adds a second battery",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "port replicator port types": [
+        "Mobile Device Accessories - CompTIA A+ 220-1201 - 1.2",
+        "which accessory mainly duplicates the ports a laptop already has?\n1. docking station\n2. port replicator\n3. webcam\n4. trackpad",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 14:27:40.616266"
+    ],
+    "docking station charging": [
+        "Mobile Device Accessories - CompTIA A+ 220-1201 - 1.2",
+        "what can a docking station usually do that a port replicator usually can't?\n1. charge the laptop\n2. connect a monitor\n3. provide usb ports\n4. provide a network connection",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 14:33:31.160725"
+    ],
+    "mouse replacement": [
+        "Mobile Device Accessories - CompTIA A+ 220-1201 - 1.2",
+        "which built-in laptop device replaces an external mouse?",
+        "trackpad",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 14:32:42.280546"
+    ],
+    "trackpad gestures": [
+        "Mobile Device Accessories - CompTIA A+ 220-1201 - 1.2",
+        "which action can a trackpad do that a mouse can't easily do?\n1. move the cursor\n2. multi-finger gestures\n3. right click\n4. scroll with a wheel",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-30 14:32:20.728768"
+    ],
+    "drawing pad purpose": [
+        "Mobile Device Accessories - CompTIA A+ 220-1201 - 1.2",
+        "which accessory gives a desktop precise stylus input like a tablet?",
+        "drawing pad",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-11-30 14:33:59.616667"
+    ],
+    "drawing pad connection": [
+        "Mobile Device Accessories - CompTIA A+ 220-1201 - 1.2",
+        "how does a drawing pad usually connect to a computer?\n1. hdmi or vga\n2. sata or m.2\n3. serial or parallel\n4. usb or bluetooth",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-11-30 14:21:39.551520"
+    ]
+}

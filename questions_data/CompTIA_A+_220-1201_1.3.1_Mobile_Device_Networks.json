@@ -1,0 +1,252 @@
+{
+    "lte full name": [
+        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
+        "what does lte stand for?",
+        "long-term evolution",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-30 18:49:23.890699"
+    ],
+    "iot full name": [
+        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
+        "what does iot stand for?",
+        "internet of things",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-30 18:49:27.194652"
+    ],
+    "newest cellular generation": [
+        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
+        "of 3g, 4g and 5g, which is the newest?",
+        "5g",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-30 18:49:33.402860"
+    ],
+    "oldest cellular generation": [
+        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
+        "of 3g, 4g and 5g, which is the oldest and slowest?",
+        "3g",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-30 18:49:36.442710"
+    ],
+    "lte generation": [
+        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
+        "lte belongs to which cellular generation?",
+        "4g",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-30 18:49:40.490660"
+    ],
+    "iot generation": [
+        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
+        "which cellular generation best supports iot devices sending large amounts of data?\n1. 3g\n2. 4g lte\n3. 5g\n4. 2g",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-30 18:50:09.786747"
+    ],
+    "longest range connection": [
+        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
+        "which wireless connection has the longest range?\n1. wi-fi\n2. cellular\n3. bluetooth\n4. nfc",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-30 18:50:21.034737"
+    ],
+    "hotspot sharing": [
+        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
+        "what does a phone hotspot share with other devices?\n1. its cellular internet connection\n2. its sim card\n3. its gps location\n4. its saved contacts",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-30 18:50:26.738865"
+    ],
+    "hotspot client connection": [
+        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
+        "how do other devices usually connect to a phone hotspot?",
+        "wi-fi",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-30 18:50:34.210683"
+    ],
+    "sim full name": [
+        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
+        "what does sim stand for?",
+        "subscriber identity module",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-30 18:50:46.290664"
+    ],
+    "esim full name": [
+        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
+        "what does esim stand for?",
+        "embedded sim",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-30 18:50:52.450734"
+    ],
+    "built-in sim type": [
+        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
+        "which sim type is built into the phone and can't be physically removed?",
+        "esim",
+        "_no explanation_",
+        "_no notes_",
+        10,
+        4,
+        "2026-11-30 18:50:55.306820"
+    ],
+    "sim identification": [
+        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
+        "what does a sim card identify to the carrier?\n1. the phone's operating system\n2. the nearest wi-fi network\n3. the phone's storage capacity\n4. the phone on the carrier network",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 18:46:52.386394"
+    ],
+    "esim activation": [
+        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
+        "how is an esim activated?\n1. by inserting a smaller card\n2. digitally, with no physical card\n3. by pairing over bluetooth\n4. by tapping with nfc",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 18:47:21.858528"
+    ],
+    "bluetooth first step": [
+        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
+        "what is the first step in pairing a bluetooth device?\n1. enable bluetooth\n2. enable pairing\n3. find a device\n4. enter the pin",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 18:47:26.890347"
+    ],
+    "bluetooth visibility step": [
+        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
+        "which pairing step makes the devices visible to each other?\n1. enable bluetooth\n2. find a device\n3. enable pairing\n4. enter the pin",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 18:47:37.994559"
+    ],
+    "bluetooth final step": [
+        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
+        "what is the last step in bluetooth pairing?\n1. enable pairing\n2. find a device\n3. enter the pin\n4. test connectivity",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 18:47:41.690562"
+    ],
+    "pairing code": [
+        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
+        "what code do you enter or confirm to finish bluetooth pairing?",
+        "pin",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 18:48:13.594417"
+    ],
+    "pin full name": [
+        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
+        "what does pin stand for?",
+        "personal identification number",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 18:48:21.474510"
+    ],
+    "bluetooth repeat pairing": [
+        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
+        "true or false: you must repeat bluetooth pairing every time you connect a device\n1. true\n2. false",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 18:48:25.402418"
+    ],
+    "gps full name": [
+        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
+        "what does gps stand for?",
+        "global positioning system",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 18:48:31.418570"
+    ],
+    "gps satellite count": [
+        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
+        "how many satellites must a phone see for accurate gps readings?",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 18:49:04.578570"
+    ],
+    "gps values": [
+        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
+        "which three values does gps determine?\n1. latitude, longitude and speed\n2. altitude, speed and heading\n3. latitude, longitude and altitude\n4. latitude, altitude and signal strength",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 18:49:10.010500"
+    ],
+    "gps source": [
+        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
+        "what does gps use to determine location?\n1. satellites\n2. cell towers\n3. wi-fi routers\n4. bluetooth beacons",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 18:49:13.330530"
+    ],
+    "cellular location source": [
+        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
+        "what does cellular location services triangulate from?",
+        "cell towers",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-11-30 18:49:17.930566"
+    ]
+}
