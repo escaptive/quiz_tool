@@ -11,7 +11,7 @@ def simplify(string):
     return "".join(new_chars)
 
 def answer_check(answer, submission):
-    similarity = SequenceMatcher(None, simplify(a), simplify(b)).ratio()
+    similarity = SequenceMatcher(None, simplify(answer), simplify(submission)).ratio()
     print (similarity)
     if similarity == 1:
         return 'correct'
@@ -21,9 +21,7 @@ def answer_check(answer, submission):
         return 'incorrect'
 
 
-a = 'internet of things'
-b = 'internet of things'
-
-
+a = 'internet of-things'
+b = 'internet of Thungs'
 
 print(answer_check(a, b))

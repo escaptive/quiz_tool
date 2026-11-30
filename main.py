@@ -1,6 +1,7 @@
 import random, json, sys
 from datetime import datetime
 from pathlib import Path
+from difflib import SequenceMatcher
 
 def get_duration(timestamp):
     start = datetime.fromisoformat(timestamp)
@@ -34,21 +35,38 @@ def subtract_confidence(current_confidence):
     return max(current_confidence - 3, 0)
 def add_confidence(current_confidence, streak):
     return min(current_confidence + streak, 10)
+def simplify(string):
+    old_chars = list(string)
+    new_chars = []
+
+    for char in old_chars:
+        if char.isalnum():
+            new_chars.append(char.lower())
+
+    return "".join(new_chars)
+def answer_check(answer, submission):
+    similarity = SequenceMatcher(None, simplify(answer), simplify(submission)).ratio()
+    if similarity == 1:
+        return 'correct'
+    elif similarity > 0.8:
+        return 'similar'
+    else:
+        return 'incorrect'
 def print_report(session_stats):
     rate = int(round((session_stats['correct']/session_stats['questions completed'])*100, 0))
     print(
-        '\nthanks for using quiz tool\n',
+        '\nthanks for using quiz tool!\n',
         f'{session_stats['questions completed']} questions completed\n',
         f'{session_stats['correct']} right\n',
         f'{session_stats['incorrect']} wrong\n',
-        f'{rate}% rate'
+        f'{rate}% rate\n'
     )
 def exit_program(session_stats):
     if session_stats['questions completed'] > 0:
         print_report(session_stats)
-        print('goodbye drongo')
+        print("goodbye!")
     else:
-        print("you didn't even do anything dickhead")
+        print("goodbye!")
     sys.exit()
 
 def main():
@@ -124,8 +142,8 @@ def main():
                 titles = list(decayed)                                                                  #creates list of question_titles
                 weights = [11 - decayed[t] for t in titles]                                             #creates list of weights for teach question_title
                 key = random.choices(titles, weights=weights)[0]                                        #chooses question_title at random, biased toward lower confidence questions                                                                       
-            elif mode_selection == '2':                                                                         #MODE 2: TEST LEAST CONFIDENT QUESTIONS FIRST
-                titles = dict(sorted(decayed.items(), key=lambda item: item[1]))                        #sorts decayed by confidence from lowest to highest
+            elif mode_selection == '2':                                                                 
+                titles = dict(sorted(decayed.items(), key=lambda item: item[1]))                        
                 key = list(titles)[0]                                                                   #retrives first question_title i.e. question_title with lowest confidence
             elif mode_selection == '3':                                                                         #MODE 3: TEST QUESTIONS BASED ON WHEN THEY WERE LAST TESTED
                 titles = dict(sorted(timestamp.items(), key=lambda item: item[1], reverse=True))      #sorts last_decayed by no. of hours_since_last_testd since last tested from high to low
@@ -143,33 +161,43 @@ def main():
                 question = entries[key][1]                      #stores content of .txt file in question variable             
             print(question, '\n')                               #prints question and a new line
 
-            submission = input()                                                            #user submits their answer                                
-            if submission == 'exit' or submission == 'EXIT':
-                exit_program(session_stats)
-            else:
-                if submission == entries[key][2]:                                           #if user submission matches answer, CORRECT
-                    print('\n' + "correct!")
-                    new_streak = old_streak + 1                                                 #update streak
-                    new_confidence = add_confidence(old_confidence, new_streak)                 #calculate confidence
-                    entries[key][5] = new_confidence                                            #update confidence
-                    entries[key][6] = new_streak                                                #update streak
-                    entries[key][7] = str(datetime.now())                                       #update time at which question was last tested i.e. now
-                    session_stats['questions completed'] += 1
-                    session_stats['correct'] += 1
-                    print(f'confidence increased from {old_confidence} to {new_confidence}')
-                    print(f'streak is now {new_streak} \n')
-                else:                                                                       #if user submission does NOT match answer, WRONG
-                    print('\n' + "wrong! The answer is:", entries[key][2], '\n')                #inform incorrect answer given. Provide correct answer
-                    new_confidence = subtract_confidence(old_confidence)
-                    entries[key][5] = new_confidence                                            #update confidence
-                    entries[key][6] = 0                                                         #update streak
-                    entries[key][7] = str(datetime.now())                                       #update time at which question was last tested i.e. now
-                    session_stats['questions completed'] += 1
-                    session_stats['incorrect'] += 1
-                    print(f'confidence decreased from {old_confidence} to {new_confidence}')
+            question_in_progress = True
+            while question_in_progress:
+                submission = input()                                                                              #user submits their answer                                
+                if submission == 'exit' or submission == 'EXIT':
+                    exit_program(session_stats)
+                else:
+                    check = answer_check(submission, entries[key][2])
+                    if check == "correct":                                           #if user submission matches answer, CORRECT
+                        print('\n' + "correct!")
+                        new_streak = old_streak + 1                                                 #update streak
+                        new_confidence = add_confidence(old_confidence, new_streak)                 #calculate confidence
+                        entries[key][5] = new_confidence                                            #update confidence
+                        entries[key][6] = new_streak                                                #update streak
+                        entries[key][7] = str(datetime.now())                                       #update time at which question was last tested i.e. now
+                        session_stats['questions completed'] += 1
+                        session_stats['correct'] += 1
+                        print(f'confidence increased from {old_confidence} to {new_confidence}')
+                        print(f'streak is now {new_streak} \n')
+                        question_in_progress = False
+                    elif check == "similar":
+                        print("\nplease re-submit answer\n",
+                              "- check for spelling errors\n",
+                              "- check for correct usage of plural/singular words\n"
+                              )
+                    elif check == "incorrect":                                                                      #if user submission does NOT match answer, WRONG
+                        print('\n' + "wrong! The answer is:", entries[key][2], '\n')                #inform incorrect answer given. Provide correct answer
+                        new_confidence = subtract_confidence(old_confidence)
+                        entries[key][5] = new_confidence                                            #update confidence
+                        entries[key][6] = 0                                                         #update streak
+                        entries[key][7] = str(datetime.now())                                       #update time at which question was last tested i.e. now
+                        session_stats['questions completed'] += 1
+                        session_stats['incorrect'] += 1
+                        print(f'confidence decreased from {old_confidence} to {new_confidence}')
+                        question_in_progress = False
 
-                with open(chosen_filepath, 'w') as f:        #open content.json with write permission
-                    json.dump(entries, f, indent=4)         #update content.json with new confidence, streak and timestamp values
+            with open(chosen_filepath, 'w') as f:        #open content.json with write permission
+                json.dump(entries, f, indent=4)         #update content.json with new confidence, streak and timestamp values
     
 if __name__ == "__main__":
     main()
