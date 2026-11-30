@@ -85,88 +85,109 @@ def main():
         paths_and_file_titles[str(i+1)] = [file_path, file_path.name]
         topics.append(str(i+1))
 
-    print('please select topic/test bank', '\n')
-    for file in paths_and_file_titles.items():
-        print(f'{file[0]}. {file[1][1]}')
-    
-    topic_selection = None
-    error_msg_1 = "incorrect user input."
-    while topic_selection not in topics:
-        try:
+    while True:
+
+        print('please select topic/test bank', '\n')
+        for file in paths_and_file_titles.items():
+            print(f'{file[0]}. {file[1][1]}')
+
+        while True:
             topic_selection = input()
-            if topic_selection == 'exit' or topic_selection == 'EXIT':
+            if topic_selection.lower() == 'exit':
+                exit_program(session_stats)
+            elif topic_selection in topics:
+                chosen_filepath = paths_and_file_titles[topic_selection][0]
+                print(f'you have selected {paths_and_file_titles[topic_selection][1]}', '\n')
+                break
+            else:
+                print("incorrect user input.")
+
+        '''
+        topic_selection = None
+        while topic_selection not in topics:
+            topic_selection = input()
+            if topic_selection.lower() == 'exit':
                 exit_program(session_stats)
             elif topic_selection in topics:
                 chosen_filepath = paths_and_file_titles[topic_selection][0]
                 print(f'you have selected {paths_and_file_titles[topic_selection][1]}', '\n')
             else:
-                print(error_msg_1)
-        except Exception:
-            print(error_msg_1)
-    
-    while True:
+                print("incorrect user input.")
+        '''
 
-        print(
-            'please select test mode: [TYPE 1, 2 OR 3]', '\n',
-            '1. standard', '\n',
-            '2. prioritize least confident', '\n',
-            '3. prioritize time since last tested', '\n'
-            )
+        topic_selected = True
+        while topic_selected:
 
-        mode_selection = None                                                     #USER MODE SELECT
-        valid_modes = ['1', '2', '3', 'exit', 'EXIT']
-        error_msg_2 = 'incorrect user input. please select 1, 2 or 3'
-        while mode_selection not in valid_modes:                                  
-            try:                                                        
-                mode_selection = input()                                          #user select mode_selection(convert input to int)
-                if mode_selection == 'exit' or mode_selection == 'EXIT':
+            print(
+                'please select test mode: [TYPE 1, 2 OR 3]', '\n',
+                '1. standard', '\n',
+                '2. prioritize least confident', '\n',
+                '3. prioritize time since last tested', '\n'
+                )
+
+            while True: 
+                mode_selection = input()
+                if mode_selection.lower() == 'exit':
                     exit_program(session_stats)
-                elif mode_selection not in valid_modes:                           #check if user input is correct
-                        print(error_msg_2)                                #return error
-            except Exception:                                           #if user does not submitt a number, cannot be converted to int
-                print(error_msg_2)                                        #return error
-
-        while True:
-
-            with open(chosen_filepath) as f:         #read content.json
-                entries = json.load(f)              #use content from content.json to construct a dictionary containing ALL question data
-
-            decayed = {}                            #create dict. populates -> question_title : confidence decayed by time since last tested
-            timestamp = {}                        #create dict. populates -> question_titke : last tested 
-
-            for title, data in entries.items():                             #iterate over question_title : data for each question
-                decayed[title] = get_current_confidence(data[5], data[7])   #calculate and update decayed dictionary with decayed confidence
-                timestamp[title] = get_duration(data[7])                  #calculate no. of hours_since_last_testd question is last tested, update timestamp 
-
-            if mode_selection == '1':                                                                           #MODE 1: TEST AT RANDOM, WITH A BIAS TOWARD LOW CONFIDENCE QUESTIONS
-                titles = list(decayed)                                                                  #creates list of question_titles
-                weights = [11 - decayed[t] for t in titles]                                             #creates list of weights for teach question_title
-                key = random.choices(titles, weights=weights)[0]                                        #chooses question_title at random, biased toward lower confidence questions                                                                       
-            elif mode_selection == '2':                                                                 
-                titles = dict(sorted(decayed.items(), key=lambda item: item[1]))                        
-                key = list(titles)[0]                                                                   #retrives first question_title i.e. question_title with lowest confidence
-            elif mode_selection == '3':                                                                         #MODE 3: TEST QUESTIONS BASED ON WHEN THEY WERE LAST TESTED
-                titles = dict(sorted(timestamp.items(), key=lambda item: item[1], reverse=True))      #sorts last_decayed by no. of hours_since_last_testd since last tested from high to low
-                key = list(titles)[0]                                                                   #retrives first question_title i.e. question_title that was tested least recently
-
-            #key = 'f strings'                                       ###un-comment this line for DEBUG i.e. test a specific question instead of choosing one at random
-
-            old_confidence = decayed[key]
-            old_streak = entries[key][6]
-
-            if entries[key][1][-4:] == '.txt':              #if entries[key][1] ends in '.txt', entries[key][1] is a filepath
-                with open(entries[key][1]) as f:                #use filepath to open the txt file which contains question
-                    question = f.read()                         #stores content of .txt file in question variable
-            else:                                           #if entries[key][1] does NOT in '.txt', entries[key][1] is the question
-                question = entries[key][1]                      #stores content of .txt file in question variable             
-            print(question, '\n')                               #prints question and a new line
-
-            question_in_progress = True
-            while question_in_progress:
-                submission = input()                                                                              #user submits their answer                                
-                if submission == 'exit' or submission == 'EXIT':
-                    exit_program(session_stats)
+                if mode_selection.lower() == 'change topic':
+                    proceed = False
+                    break
+                elif mode_selection not in ('1', '2', '3'):
+                    print('incorrect user input. please select 1, 2 or 3')
                 else:
+                    proceed = True
+                    break
+            
+            if proceed != True:
+                break
+
+            mode_selected = True
+            while mode_selected:
+
+                with open(chosen_filepath) as f:         #read content.json
+                    entries = json.load(f)              #use content from content.json to construct a dictionary containing ALL question data
+
+                decayed = {}                            #create dict. populates -> question_title : confidence decayed by time since last tested
+                timestamp = {}                        #create dict. populates -> question_titke : last tested 
+
+                for title, data in entries.items():                             #iterate over question_title : data for each question
+                    decayed[title] = get_current_confidence(data[5], data[7])   #calculate and update decayed dictionary with decayed confidence
+                    timestamp[title] = get_duration(data[7])                  #calculate no. of hours_since_last_testd question is last tested, update timestamp 
+
+                if mode_selection == '1':                                                                           #MODE 1: TEST AT RANDOM, WITH A BIAS TOWARD LOW CONFIDENCE QUESTIONS
+                    titles = list(decayed)                                                                  #creates list of question_titles
+                    weights = [11 - decayed[t] for t in titles]                                             #creates list of weights for teach question_title
+                    key = random.choices(titles, weights=weights)[0]                                        #chooses question_title at random, biased toward lower confidence questions                                                                       
+                elif mode_selection == '2':                                                                 
+                    titles = dict(sorted(decayed.items(), key=lambda item: item[1]))                        
+                    key = list(titles)[0]                                                                   #retrives first question_title i.e. question_title with lowest confidence
+                elif mode_selection == '3':                                                                         #MODE 3: TEST QUESTIONS BASED ON WHEN THEY WERE LAST TESTED
+                    titles = dict(sorted(timestamp.items(), key=lambda item: item[1], reverse=True))      #sorts last_decayed by no. of hours_since_last_testd since last tested from high to low
+                    key = list(titles)[0]                                                                   #retrives first question_title i.e. question_title that was tested least recently
+
+                old_confidence = decayed[key]
+                old_streak = entries[key][6]
+
+                if entries[key][1][-4:] == '.txt':              #if entries[key][1] ends in '.txt', entries[key][1] is a filepath
+                    with open(entries[key][1]) as f:                #use filepath to open the txt file which contains question
+                        question = f.read()                         #stores content of .txt file in question variable
+                else:                                           #if entries[key][1] does NOT in '.txt', entries[key][1] is the question
+                    question = entries[key][1]                      #stores content of .txt file in question variable             
+                print(question, '\n')                               #prints question and a new line
+
+                while True:
+
+                    submission = input()                                                                              #user submits their answer                                
+                    if submission.lower() == 'exit':
+                        exit_program(session_stats)
+                    elif submission.lower() == 'change mode':
+                        mode_selected = False
+                        break
+                    elif submission.lower() == 'change topic':
+                        mode_selected = False
+                        topic_selected = False
+                        break
+
                     check = answer_check(submission, entries[key][2])
                     if check == "correct":                                           #if user submission matches answer, CORRECT
                         print('\n' + "correct!")
@@ -179,12 +200,12 @@ def main():
                         session_stats['correct'] += 1
                         print(f'confidence increased from {old_confidence} to {new_confidence}')
                         print(f'streak is now {new_streak} \n')
-                        question_in_progress = False
+                        break
                     elif check == "similar":
                         print("\nplease re-submit answer\n",
-                              "- check for spelling errors\n",
-                              "- check for correct usage of plural/singular words\n"
-                              )
+                                "- check for spelling errors\n",
+                                "- check for correct usage of plural/singular words\n"
+                                )
                     elif check == "incorrect":                                                                      #if user submission does NOT match answer, WRONG
                         print('\n' + "wrong! The answer is:", entries[key][2], '\n')                #inform incorrect answer given. Provide correct answer
                         new_confidence = subtract_confidence(old_confidence)
@@ -194,10 +215,10 @@ def main():
                         session_stats['questions completed'] += 1
                         session_stats['incorrect'] += 1
                         print(f'confidence decreased from {old_confidence} to {new_confidence}')
-                        question_in_progress = False
+                        break
 
-            with open(chosen_filepath, 'w') as f:        #open content.json with write permission
-                json.dump(entries, f, indent=4)         #update content.json with new confidence, streak and timestamp values
-    
+                with open(chosen_filepath, 'w') as f:        #open content.json with write permission
+                    json.dump(entries, f, indent=4)         #update content.json with new confidence, streak and timestamp values
+
 if __name__ == "__main__":
     main()
