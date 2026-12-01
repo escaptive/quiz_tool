@@ -1,0 +1,272 @@
+{
+    "mdm full name": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "what does mdm stand for?",
+        "mobile device management",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 16:47:11.629861"
+    ],
+    "byod full name": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "what does byod stand for?",
+        "bring your own device",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 16:47:18.134554"
+    ],
+    "cope full name": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "what does cope stand for?",
+        "corporate owned, personally enabled",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 16:47:26.749363"
+    ],
+    "cyod full name": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "what does cyod stand for?",
+        "choose your own device",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 16:47:32.349921"
+    ],
+    "byod owner": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "who owns the phone in a byod setup?\n1. the company\n2. the employee\n3. the cellular carrier\n4. the phone manufacturer",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-01 16:41:30.418997"
+    ],
+    "cope owner": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "who owns the phone in a cope setup?\n1. the employee\n2. the cellular carrier\n3. the company\n4. the phone manufacturer",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-01 16:41:32.826485"
+    ],
+    "mdm purpose": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "what is the main purpose of an mdm?\n1. encrypting cellular network traffic\n2. managing only company-owned laptops\n3. managing mobile devices from one central place\n4. backing up a single phone to a pc",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-01 16:41:36.402174"
+    ],
+    "mdm ownership": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "true or false: an mdm can only manage company-owned devices\n1. true\n2. false",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-01 16:41:39.498188"
+    ],
+    "mdm disable features": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "true or false: an mdm can disable features such as a phone's camera or gps\n1. true\n2. false",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-01 16:41:43.842460"
+    ],
+    "mdm screen lock": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "true or false: an mdm can require a pin to unlock a phone's screen lock\n1. true\n2. false",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-01 16:41:46.346282"
+    ],
+    "mdm app control": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "which of these can an mdm do with applications?\n1. allow, block, or push installs\n2. only suggest apps to users\n3. only list installed apps\n4. only scan apps for malware",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-01 16:41:50.898266"
+    ],
+    "mdm work partition": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "what can an mdm set up on a personal phone for corporate data?\n1. a second operating system\n2. a separate phone number\n3. a hidden wi-fi network\n4. a partitioned area",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-01 16:42:49.594452"
+    ],
+    "cellular data allowance": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "what should you check to see how much cellular data is allowed?\n1. the sim card\n2. the cellular provider contract\n3. the mdm console\n4. the bluetooth settings",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-01 16:43:44.242763"
+    ],
+    "exchange vs gmail sync": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "true or false: sync settings for microsoft exchange and google mail must always be identical\n1. true\n2. false",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-01 16:43:53.066620"
+    ],
+    "byod challenge": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "what is the main challenge of byod for an organization?\n1. protecting work data and keeping personal data private\n2. buying a new phone for each employee\n3. standardizing every phone model\n4. setting up a separate cellular contract",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-01 16:43:56.283115"
+    ],
+    "byod employee benefit": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "why do employees often like byod?\n1. the company pays for their phone\n2. the company gets full control of it\n3. they get a faster cellular plan\n4. they only carry one phone",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-01 16:43:59.538916"
+    ],
+    "byod lost phone": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "an employee's byod phone is lost, traded in, or upgraded. what should the organization have defined for it?\n1. a new cellular contract\n2. a policy for the company data on the phone\n3. a replacement sim card\n4. a new phone model for the employee",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-01 16:44:44.563333"
+    ],
+    "personal photos": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "a byod phone holds family photos and company files. how does an mdm help protect both?\n1. blocks personal apps completely\n2. copies the photos to company storage\n3. separates personal data from work data\n4. disables the phone's camera",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-01 16:44:54.971010"
+    ],
+    "corporate email setup": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "a company wants new phones to open corporate email without users changing any settings. what should the admin do?\n1. configure the email settings in the mdm\n2. give each user the server settings\n3. have users create personal accounts\n4. install the email app by hand on each phone",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-01 16:45:02.346872"
+    ],
+    "mdm time savings": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "why does an mdm save administrators time?\n1. users configure their own phones\n2. the carrier configures each phone\n3. phones are configured at a central facility\n4. settings are set once and pushed to every phone",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-01 16:45:09.194959"
+    ],
+    "two-factor reason": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "why might security teams require two-factor authentication on mobile devices?\n1. they cannot be managed by an mdm\n2. they are outside the company and easily lost\n3. they only use public wi-fi\n4. they use older cellular generations",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-01 16:45:18.490791"
+    ],
+    "cope scenario": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "a company buys a phone, assigns it to an employee, manages it fully, and allows personal use. which model is this?\n1. byod\n2. cyod\n3. cope\n4. mdm",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-01 16:45:44.723187"
+    ],
+    "cope control reason": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "why does the company have complete control over a cope phone?\n1. the company purchased the phone\n2. the employee enrolled the phone\n3. the carrier manages the phone\n4. the phone has no personal data",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-01 16:46:20.275298"
+    ],
+    "cyod difference": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "how does cyod add flexibility compared to cope?\n1. the user brings a personal phone\n2. the user chooses from a selection of devices\n3. the user manages the policies\n4. the user picks the carrier",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-01 16:46:24.659525"
+    ],
+    "over the air sync": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "why does an mdm synchronize device data over the air?\n1. phones cannot store data locally\n2. cellular providers require it\n3. phones are rarely plugged in to a central facility\n4. it uses less battery",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-01 16:46:28.442958"
+    ],
+    "replacement restore": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "a phone is damaged and replaced. what helps restore its data on the new phone?\n1. the old sim card\n2. the phone's gps history\n3. the carrier's tower records\n4. data synchronized over the air",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-01 16:46:35.491198"
+    ],
+    "wi-fi only sync": [
+        "Mobile Device Management - CompTIA A+ 220-1201 - 1.3",
+        "an organization doesn't want data synced over the cellular network because of cost. what can the admin specify?\n1. sync over wi-fi only\n2. sync over cellular first, then wi-fi\n3. sync over wi-fi and cellular\n4. sync over cellular only",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-01 16:47:04.211569"
+    ]
+}

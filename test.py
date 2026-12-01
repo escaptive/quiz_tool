@@ -1,27 +1,11 @@
-from difflib import SequenceMatcher
+import random
 
-def simplify(string):
-    old_chars = list(string)
-    new_chars = []
+with open(chosen_filepath) as f:         #read content.json
+    entries = json.load(f)              #use content from content.json to construct a dictionary containing ALL question data
 
-    for char in old_chars:
-        if char.isalnum():
-            new_chars.append(char.lower())
+decayed = {}                            #create dict. populates -> question_title : confidence decayed by time since last tested
+timestamp = {}                        #create dict. populates -> question_titke : last tested 
 
-    return "".join(new_chars)
-
-def answer_check(answer, submission):
-    similarity = SequenceMatcher(None, simplify(answer), simplify(submission)).ratio()
-    print (similarity)
-    if similarity == 1:
-        return 'correct'
-    elif similarity > 0.8:
-        return 'similar'
-    else:
-        return 'incorrect'
-
-
-a = 'internet of-things'
-b = 'internet of Thungs'
-
-print(answer_check(a, b))
+for title, data in entries.items():                             #iterate over question_title : data for each question
+    decayed[title] = get_current_confidence(data[5], data[7])   #calculate and update decayed dictionary with decayed confidence
+    timestamp[title] = get_duration(data[7])                  #calculate no. of hours_since_last_testd question is last tested, update timestamp 

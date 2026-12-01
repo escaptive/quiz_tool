@@ -141,8 +141,6 @@ def main():
                     decayed[title] = get_current_confidence(data[5], data[7])   #calculate and update decayed dictionary with decayed confidence
                     timestamp[title] = get_duration(data[7])                  #calculate no. of hours_since_last_testd question is last tested, update timestamp 
 
-                
-
                 if mode_selection == '1':                                                                           #MODE 1: TEST AT RANDOM, WITH A BIAS TOWARD LOW CONFIDENCE QUESTIONS
                     titles = list(decayed)                                                                  #creates list of question_titles
                     weights = [11 - decayed[t] for t in titles]                                             #creates list of weights for teach question_title

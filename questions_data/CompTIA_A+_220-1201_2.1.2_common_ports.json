@@ -1,0 +1,582 @@
+{
+    "ftp full name": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what does ftp stand for?",
+        "file transfer protocol",
+        "_no explanation_",
+        "_no notes_",
+        6,
+        3,
+        "2026-12-01 22:33:38.167727"
+    ],
+    "ftp purpose": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what is ftp used for?\n1. encrypted remote command-line access\n2. translating names into ip addresses\n3. transferring files between devices\n4. viewing and controlling a remote desktop",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:00:05.129864"
+    ],
+    "ftp ports": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what port(s) does ftp use?\n1. tcp/20 and tcp/21\n2. tcp/21 and tcp/22\n3. udp/20 and udp/21\n4. tcp/20 and tcp/23",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:00:08.481896"
+    ],
+    "ftp control port": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "which ftp port is used for control?",
+        "tcp/21",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:00:16.401788"
+    ],
+    "ftp data port": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "which ftp port is used for active data transfer?",
+        "tcp/20",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:00:34.178007"
+    ],
+    "ssh full name": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what does ssh stand for?",
+        "secure shell",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:00:37.721911"
+    ],
+    "ssh purpose": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what is ssh used for?\n1. unencrypted remote command-line access\n2. viewing and controlling a remote desktop\n3. sending email between servers\n4. encrypted remote command-line access",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:01:20.138196"
+    ],
+    "ssh port": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what port(s) does ssh use?",
+        "tcp/22",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:01:43.090194"
+    ],
+    "telnet full name": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what does telnet stand for?",
+        "telecommunications network",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:01:49.994212"
+    ],
+    "telnet purpose": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what is telnet used for?\n1. encrypted remote command-line access\n2. unencrypted remote command-line access\n3. viewing and controlling a remote desktop\n4. unencrypted web traffic",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:01:53.146114"
+    ],
+    "telnet port": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what port(s) does telnet use?",
+        "tcp/23",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:02:04.474153"
+    ],
+    "telnet scenario": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "a very old device does not support ssh. which protocol can you use to administer it at the command line?",
+        "telnet",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:02:16.098324"
+    ],
+    "telnet blocked": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "why do most organizations prevent the use of telnet?\n1. it cannot use a username and password\n2. it sends all data unencrypted\n3. it uses a different command line than ssh\n4. it can only connect to local devices",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:11:34.092042"
+    ],
+    "ssh replacement": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "which protocol should replace telnet for secure command-line access?",
+        "ssh",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:11:40.107832"
+    ],
+    "smtp full name": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what does smtp stand for?",
+        "simple mail transfer protocol",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:11:50.180021"
+    ],
+    "smtp purpose": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what is smtp used for?\n1. downloading email to a local client\n2. syncing a mailbox across multiple clients\n3. translating names into ip addresses\n4. sending email between servers",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:12:00.603917"
+    ],
+    "smtp port": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what port(s) does smtp use?",
+        "tcp/25",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:12:15.875983"
+    ],
+    "email receive": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "which two protocols commonly receive email?\n1. pop3 and imap\n2. smtp and pop3\n3. smtp and imap\n4. imap and ldap",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:12:23.211970"
+    ],
+    "dns full name": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what does dns stand for?",
+        "domain name system",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:12:46.244157"
+    ],
+    "dns purpose": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what is dns used for?\n1. assigning ip addresses automatically\n2. sending email between servers\n3. translating names into ip addresses\n4. accessing a directory of users and resources",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:13:52.180328"
+    ],
+    "dns port": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what port(s) does dns use?",
+        "udp/53",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:14:04.940348"
+    ],
+    "fqdn translation": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what does dns translate a fully qualified domain name into?",
+        "ip address",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:14:15.124438"
+    ],
+    "dhcp full name": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what does dhcp stand for?",
+        "dynamic host configuration protocol",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:14:31.948337"
+    ],
+    "dhcp purpose": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what is dhcp used for?\n1. assigning ip addresses automatically\n2. translating names into ip addresses\n3. accessing a directory of users and resources\n4. viewing and controlling a remote desktop",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:14:38.068405"
+    ],
+    "dhcp ports": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what port(s) does dhcp use?\n1. tcp/67 and tcp/68\n2. udp/53 and udp/67\n3. udp/67 and udp/68\n4. udp/68 and udp/69",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:14:46.740508"
+    ],
+    "http full name": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what does http stand for?",
+        "hypertext transfer protocol",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:14:59.700431"
+    ],
+    "http purpose": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what is http used for?\n1. encrypted web traffic\n2. unencrypted web traffic\n3. downloading email to a local client\n4. unencrypted remote command-line access",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:15:04.580400"
+    ],
+    "http port": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what port(s) does http use?",
+        "tcp/80",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:15:09.724448"
+    ],
+    "https full name": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what does https stand for?",
+        "hypertext transfer protocol secure",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:15:20.908558"
+    ],
+    "https purpose": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what is https used for?\n1. unencrypted web traffic\n2. encrypted remote command-line access\n3. sending email between servers\n4. encrypted web traffic",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:15:58.188714"
+    ],
+    "https port": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what port(s) does https use?",
+        "tcp/443",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:16:04.308823"
+    ],
+    "https 443 meaning": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "traffic is using tcp port 443. what does that suggest about the web data?\n1. it is sent in the clear\n2. it is an email message\n3. it is encrypted\n4. it is a dns lookup",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:16:11.492652"
+    ],
+    "pop3 full name": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what does pop3 stand for?",
+        "post office protocol version 3",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:16:23.388883"
+    ],
+    "pop3 purpose": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what is pop3 used for?\n1. downloading email to a local client\n2. sending email between servers\n3. syncing a mailbox across multiple clients\n4. accessing a directory of users and resources",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:26:36.998806"
+    ],
+    "pop3 port": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what port(s) does pop3 use?",
+        "tcp/110",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:26:48.422525"
+    ],
+    "imap full name": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what does imap stand for?",
+        "internet message access protocol",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:26:55.790644"
+    ],
+    "imap purpose": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what is imap used for?\n1. sending email between servers\n2. accessing a directory of users and resources\n3. translating names into ip addresses\n4. syncing a mailbox across multiple clients",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:27:38.710666"
+    ],
+    "imap port": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what port(s) does imap use?",
+        "tcp/143",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:27:50.326728"
+    ],
+    "imap scenario": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "folders made on a laptop must also appear on a phone. which email protocol syncs them?",
+        "imap",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:27:58.158712"
+    ],
+    "smb full name": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what does smb stand for?",
+        "server message block",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:28:06.734863"
+    ],
+    "cifs full name": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what does cifs stand for?",
+        "common internet file system",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:28:46.262857"
+    ],
+    "smb purpose": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what is smb used for?\n1. accessing a directory of users and resources\n2. file and printer sharing between windows devices\n3. assigning ip addresses automatically\n4. sending email between servers",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:28:55.222996"
+    ],
+    "smb port": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what port(s) does smb use?",
+        "tcp/445",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:29:37.542972"
+    ],
+    "netbios full name": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what does netbios stand for?",
+        "network basic input/output system",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:30:26.287183"
+    ],
+    "netbios purpose": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what is netbios used for?\n1. assigning ip addresses automatically\n2. viewing and controlling a remote desktop\n3. accessing a directory of users and resources\n4. name and session services on older windows",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:30:37.351223"
+    ],
+    "netbios ports": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what port(s) does netbios use?\n1. udp/137 and tcp/139\n2. tcp/137 and udp/139\n3. udp/137 and tcp/445\n4. tcp/139 and tcp/445",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:31:17.839354"
+    ],
+    "netbios name port": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "which port does the netbios name service use?",
+        "udp/137",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:31:27.159495"
+    ],
+    "netbios session port": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "which port does netbios use to set up sessions?",
+        "tcp/139",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:31:32.159445"
+    ],
+    "ldap full name": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what does ldap stand for?",
+        "lightweight directory access protocol",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:31:44.847369"
+    ],
+    "ldap purpose": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what is ldap used for?\n1. assigning ip addresses automatically\n2. accessing a directory of users and resources\n3. translating names into ip addresses\n4. file and printer sharing between windows devices",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:31:51.623468"
+    ],
+    "ldap port": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what port(s) does ldap use?",
+        "tcp/389",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:32:24.879748"
+    ],
+    "ldaps full name": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what does ldaps stand for?",
+        "lightweight directory access protocol secure",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:32:40.855786"
+    ],
+    "ldaps purpose": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what is ldaps used for?\n1. unencrypted directory access\n2. encrypted web traffic\n3. encrypted remote command-line access\n4. encrypted directory access",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:32:46.263672"
+    ],
+    "ldaps port": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what port(s) does ldaps use?",
+        "tcp/636",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:33:09.775685"
+    ],
+    "rdp full name": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what does rdp stand for?",
+        "remote desktop protocol",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:33:17.015819"
+    ],
+    "rdp purpose": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what is rdp used for?\n1. encrypted remote command-line access\n2. transferring files between devices\n3. viewing and controlling a remote desktop\n4. file and printer sharing between windows devices",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:33:20.623717"
+    ],
+    "rdp port": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "what port(s) does rdp use?",
+        "tcp/3389",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:33:25.863725"
+    ],
+    "rdp os": [
+        "Common Ports - CompTIA A+ 220-1201 - 2.1",
+        "rdp is primarily used to control which operating system?",
+        "windows",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-01 22:33:31.679635"
+    ]
+}
