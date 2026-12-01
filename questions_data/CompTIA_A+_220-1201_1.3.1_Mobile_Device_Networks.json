@@ -5,9 +5,9 @@
         "long-term evolution",
         "_no explanation_",
         "_no notes_",
-        6,
-        3,
-        "2026-11-30 23:03:46.612428"
+        8,
+        4,
+        "2026-12-01 15:22:53.214816"
     ],
     "iot full name": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -15,29 +15,9 @@
         "internet of things",
         "_no explanation_",
         "_no notes_",
-        6,
-        3,
-        "2026-11-30 23:03:52.620466"
-    ],
-    "newest cellular generation": [
-        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
-        "of 3g, 4g and 5g, which is the newest?",
-        "5g",
-        "_no explanation_",
-        "_no notes_",
-        6,
-        3,
-        "2026-11-30 23:04:10.860581"
-    ],
-    "oldest cellular generation": [
-        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
-        "of 3g, 4g and 5g, which is the oldest and slowest?",
-        "3g",
-        "_no explanation_",
-        "_no notes_",
-        6,
-        3,
-        "2026-11-30 23:04:15.676665"
+        8,
+        4,
+        "2026-12-01 15:22:56.871022"
     ],
     "lte generation": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -45,9 +25,9 @@
         "4g",
         "_no explanation_",
         "_no notes_",
-        6,
-        3,
-        "2026-11-30 23:04:18.588611"
+        8,
+        4,
+        "2026-12-01 15:25:56.405382"
     ],
     "iot generation": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -55,9 +35,9 @@
         "3",
         "_no explanation_",
         "_no notes_",
-        6,
+        7,
         3,
-        "2026-11-30 23:04:23.252388"
+        "2026-12-01 15:26:14.852993"
     ],
     "longest range connection": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -65,9 +45,9 @@
         "2",
         "_no explanation_",
         "_no notes_",
-        6,
-        3,
-        "2026-11-30 23:04:28.012647"
+        1,
+        0,
+        "2026-12-01 15:34:55.720778"
     ],
     "hotspot sharing": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -135,9 +115,9 @@
         "2",
         "_no explanation_",
         "_no notes_",
+        4,
         3,
-        2,
-        "2026-11-30 22:55:43.283673"
+        "2026-12-01 15:06:27.593576"
     ],
     "bluetooth first step": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -145,9 +125,9 @@
         "1",
         "_no explanation_",
         "_no notes_",
+        4,
         3,
-        2,
-        "2026-11-30 22:55:49.363760"
+        "2026-12-01 15:06:33.409777"
     ],
     "bluetooth visibility step": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -155,9 +135,9 @@
         "3",
         "_no explanation_",
         "_no notes_",
+        6,
         3,
-        2,
-        "2026-11-30 22:56:45.843636"
+        "2026-12-01 15:22:45.628693"
     ],
     "bluetooth final step": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -165,9 +145,9 @@
         "4",
         "_no explanation_",
         "_no notes_",
+        4,
         3,
-        2,
-        "2026-11-30 22:56:51.483810"
+        "2026-12-01 15:11:27.026650"
     ],
     "pairing code": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -175,9 +155,9 @@
         "pin",
         "_no explanation_",
         "_no notes_",
+        4,
         3,
-        2,
-        "2026-11-30 22:57:04.275887"
+        "2026-12-01 15:11:33.938630"
     ],
     "pin full name": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -185,9 +165,9 @@
         "personal identification number",
         "_no explanation_",
         "_no notes_",
+        4,
         3,
-        2,
-        "2026-11-30 22:57:12.595740"
+        "2026-12-01 15:11:42.244866"
     ],
     "bluetooth repeat pairing": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -195,9 +175,9 @@
         "2",
         "_no explanation_",
         "_no notes_",
+        4,
         3,
-        2,
-        "2026-11-30 22:57:14.835740"
+        "2026-12-01 15:11:51.586317"
     ],
     "gps full name": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -205,9 +185,9 @@
         "global positioning system",
         "_no explanation_",
         "_no notes_",
+        4,
         3,
-        2,
-        "2026-11-30 22:57:20.827687"
+        "2026-12-01 15:12:01.556802"
     ],
     "gps satellite count": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -215,9 +195,9 @@
         "4",
         "_no explanation_",
         "_no notes_",
+        4,
         3,
-        2,
-        "2026-11-30 22:57:23.859678"
+        "2026-12-01 15:12:04.314656"
     ],
     "gps values": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -225,9 +205,9 @@
         "3",
         "_no explanation_",
         "_no notes_",
+        4,
         3,
-        2,
-        "2026-11-30 22:57:31.019697"
+        "2026-12-01 15:12:07.355090"
     ],
     "gps source": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -235,9 +215,9 @@
         "1",
         "_no explanation_",
         "_no notes_",
+        4,
         3,
-        2,
-        "2026-11-30 22:58:58.763837"
+        "2026-12-01 15:12:24.706450"
     ],
     "cellular location source": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -245,9 +225,9 @@
         "cell towers",
         "_no explanation_",
         "_no notes_",
+        4,
         3,
-        2,
-        "2026-11-30 22:59:03.932195"
+        "2026-12-01 15:12:32.013669"
     ],
     "hotspot scenario": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -255,9 +235,9 @@
         "2",
         "_no explanation_",
         "_no notes_",
+        4,
         3,
-        2,
-        "2026-11-30 22:59:17.787957"
+        "2026-12-01 15:12:52.674981"
     ],
     "hotspot internet source": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -265,9 +245,9 @@
         "4",
         "_no explanation_",
         "_no notes_",
+        4,
         3,
-        2,
-        "2026-11-30 22:59:31.043987"
+        "2026-12-01 15:16:38.499457"
     ],
     "esim transfer scenario": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -275,9 +255,9 @@
         "1",
         "_no explanation_",
         "_no notes_",
+        4,
         3,
-        2,
-        "2026-11-30 22:38:36.049788"
+        "2026-12-01 15:17:01.427438"
     ],
     "esim vs physical sim": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -285,9 +265,9 @@
         "3",
         "_no explanation_",
         "_no notes_",
+        4,
         3,
-        2,
-        "2026-11-30 23:00:06.820153"
+        "2026-12-01 15:17:32.451380"
     ],
     "esim multiple profiles": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -295,9 +275,9 @@
         "4",
         "_no explanation_",
         "_no notes_",
+        4,
         3,
-        2,
-        "2026-11-30 23:00:26.956003"
+        "2026-12-01 15:17:36.523334"
     ],
     "5g and iot": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -305,19 +285,9 @@
         "2",
         "_no explanation_",
         "_no notes_",
+        4,
         3,
-        2,
-        "2026-11-30 23:01:30.764258"
-    ],
-    "3g limitation": [
-        "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
-        "a user's older phone supports only 3g. what is the main limitation?\n1. slower data than 4g and 5g\n2. it can't make voice calls\n3. it can't use a sim card\n4. it can't connect to wi-fi",
-        "1",
-        "_no explanation_",
-        "_no notes_",
-        3,
-        2,
-        "2026-11-30 23:01:42.756276"
+        "2026-12-01 15:18:00.163447"
     ],
     "bluetooth pairing order": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -325,9 +295,9 @@
         "3",
         "_no explanation_",
         "_no notes_",
+        4,
         3,
-        2,
-        "2026-11-30 23:01:50.148259"
+        "2026-12-01 15:18:16.571926"
     ],
     "headset not listed": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -335,9 +305,9 @@
         "2",
         "_no explanation_",
         "_no notes_",
+        4,
         3,
-        2,
-        "2026-11-30 23:01:58.588326"
+        "2026-12-01 15:18:22.619833"
     ],
     "why pairing needs a pin": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -345,9 +315,9 @@
         "4",
         "_no explanation_",
         "_no notes_",
+        4,
         3,
-        2,
-        "2026-11-30 23:03:10.452316"
+        "2026-12-01 15:21:09.788561"
     ],
     "gps fails indoors": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -355,9 +325,9 @@
         "1",
         "_no explanation_",
         "_no notes_",
+        4,
         3,
-        2,
-        "2026-11-30 23:03:15.980415"
+        "2026-12-01 15:21:16.228225"
     ],
     "gps unavailable fallback": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -365,9 +335,9 @@
         "3",
         "_no explanation_",
         "_no notes_",
+        4,
         3,
-        2,
-        "2026-11-30 23:03:31.164290"
+        "2026-12-01 15:21:23.556615"
     ],
     "full bars no data": [
         "Mobile Device Networks - CompTIA A+ 220-1201 - 1.3",
@@ -375,8 +345,8 @@
         "2",
         "_no explanation_",
         "_no notes_",
+        4,
         3,
-        2,
-        "2026-11-30 23:03:39.076408"
+        "2026-12-01 15:22:01.956259"
     ]
 }

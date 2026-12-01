@@ -102,19 +102,6 @@ def main():
             else:
                 print("incorrect user input.")
 
-        '''
-        topic_selection = None
-        while topic_selection not in topics:
-            topic_selection = input()
-            if topic_selection.lower() == 'exit':
-                exit_program(session_stats)
-            elif topic_selection in topics:
-                chosen_filepath = paths_and_file_titles[topic_selection][0]
-                print(f'you have selected {paths_and_file_titles[topic_selection][1]}', '\n')
-            else:
-                print("incorrect user input.")
-        '''
-
         topic_selected = True
         while topic_selected:
 
@@ -154,6 +141,8 @@ def main():
                     decayed[title] = get_current_confidence(data[5], data[7])   #calculate and update decayed dictionary with decayed confidence
                     timestamp[title] = get_duration(data[7])                  #calculate no. of hours_since_last_testd question is last tested, update timestamp 
 
+                
+
                 if mode_selection == '1':                                                                           #MODE 1: TEST AT RANDOM, WITH A BIAS TOWARD LOW CONFIDENCE QUESTIONS
                     titles = list(decayed)                                                                  #creates list of question_titles
                     weights = [11 - decayed[t] for t in titles]                                             #creates list of weights for teach question_title
@@ -165,15 +154,22 @@ def main():
                     titles = dict(sorted(timestamp.items(), key=lambda item: item[1], reverse=True))      #sorts last_decayed by no. of hours_since_last_testd since last tested from high to low
                     key = list(titles)[0]                                                                   #retrives first question_title i.e. question_title that was tested least recently
 
+                # debug tool: - verify that the above code block orders questions by 
+                #               confidence or by time since last tested
+                #             - print to verify that chosen question is the one with
+                #               either thelowest confidence or longst time since
+                #               last tested 
+                #------------------------------------------------------------------
+                #for x, value in titles.items():
+                #    print(x, value)
+                #print("\n", "TEST", 'CHOSEN KEY', key, "\n")
+                #------------------------------------------------------------------
+
                 old_confidence = decayed[key]
                 old_streak = entries[key][6]
-
-                if entries[key][1][-4:] == '.txt':              #if entries[key][1] ends in '.txt', entries[key][1] is a filepath
-                    with open(entries[key][1]) as f:                #use filepath to open the txt file which contains question
-                        question = f.read()                         #stores content of .txt file in question variable
-                else:                                           #if entries[key][1] does NOT in '.txt', entries[key][1] is the question
-                    question = entries[key][1]                      #stores content of .txt file in question variable             
-                print(question, '\n')                               #prints question and a new line
+                
+                question = entries[key][1]                                  
+                print(question, '\n')                               
 
                 while True:
 
