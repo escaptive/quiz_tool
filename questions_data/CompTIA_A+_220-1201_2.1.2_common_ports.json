@@ -5,9 +5,9 @@
         "file transfer protocol",
         "_no explanation_",
         "_no notes_",
-        6,
-        3,
-        "2026-12-01 22:33:38.167727"
+        9,
+        4,
+        "2026-12-02 05:53:14.035489"
     ],
     "ftp purpose": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -15,9 +15,9 @@
         "3",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:00:05.129864"
+        9,
+        4,
+        "2026-12-02 05:53:21.231533"
     ],
     "ftp ports": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -25,9 +25,9 @@
         "1",
         "_no explanation_",
         "_no notes_",
+        6,
         3,
-        2,
-        "2026-12-01 22:00:08.481896"
+        "2026-12-03 12:26:05.628075"
     ],
     "ftp control port": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -35,9 +35,9 @@
         "tcp/21",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:00:16.401788"
+        6,
+        4,
+        "2026-12-03 12:10:46.062799"
     ],
     "ftp data port": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -45,9 +45,9 @@
         "tcp/20",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:00:34.178007"
+        6,
+        4,
+        "2026-12-03 12:10:50.548109"
     ],
     "ssh full name": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -55,9 +55,9 @@
         "secure shell",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:00:37.721911"
+        6,
+        4,
+        "2026-12-03 12:10:56.697822"
     ],
     "ssh purpose": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -65,9 +65,9 @@
         "4",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:01:20.138196"
+        6,
+        4,
+        "2026-12-03 12:11:11.259622"
     ],
     "ssh port": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -75,9 +75,9 @@
         "tcp/22",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:01:43.090194"
+        7,
+        4,
+        "2026-12-03 12:26:10.973283"
     ],
     "telnet full name": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -85,9 +85,9 @@
         "telecommunications network",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:01:49.994212"
+        6,
+        4,
+        "2026-12-03 12:11:19.592762"
     ],
     "telnet purpose": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -95,9 +95,9 @@
         "2",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:01:53.146114"
+        6,
+        4,
+        "2026-12-03 12:11:25.988346"
     ],
     "telnet port": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -105,9 +105,9 @@
         "tcp/23",
         "_no explanation_",
         "_no notes_",
+        6,
         3,
-        2,
-        "2026-12-01 22:02:04.474153"
+        "2026-12-03 12:26:16.822454"
     ],
     "telnet scenario": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -115,9 +115,9 @@
         "telnet",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:02:16.098324"
+        6,
+        4,
+        "2026-12-03 12:12:51.799997"
     ],
     "telnet blocked": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -125,9 +125,9 @@
         "2",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:11:34.092042"
+        6,
+        4,
+        "2026-12-03 12:13:01.943821"
     ],
     "ssh replacement": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -135,9 +135,9 @@
         "ssh",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:11:40.107832"
+        6,
+        4,
+        "2026-12-03 12:13:21.644437"
     ],
     "smtp full name": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -145,9 +145,9 @@
         "simple mail transfer protocol",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:11:50.180021"
+        7,
+        4,
+        "2026-12-03 12:26:26.394268"
     ],
     "smtp purpose": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -155,9 +155,9 @@
         "4",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:12:00.603917"
+        7,
+        4,
+        "2026-12-03 12:27:44.794415"
     ],
     "smtp port": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -165,9 +165,9 @@
         "tcp/25",
         "_no explanation_",
         "_no notes_",
+        6,
         3,
-        2,
-        "2026-12-01 22:12:15.875983"
+        "2026-12-03 12:28:02.816499"
     ],
     "email receive": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -175,9 +175,9 @@
         "1",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:12:23.211970"
+        6,
+        4,
+        "2026-12-03 12:13:25.763690"
     ],
     "dns full name": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -185,9 +185,9 @@
         "domain name system",
         "_no explanation_",
         "_no notes_",
+        6,
         3,
-        2,
-        "2026-12-01 22:12:46.244157"
+        "2026-12-03 12:28:07.909572"
     ],
     "dns purpose": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -195,9 +195,9 @@
         "3",
         "_no explanation_",
         "_no notes_",
+        6,
         3,
-        2,
-        "2026-12-01 22:13:52.180328"
+        "2026-12-03 12:28:40.552937"
     ],
     "dns port": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -205,9 +205,9 @@
         "udp/53",
         "_no explanation_",
         "_no notes_",
+        6,
         3,
-        2,
-        "2026-12-01 22:14:04.940348"
+        "2026-12-03 12:29:09.033130"
     ],
     "fqdn translation": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -215,9 +215,9 @@
         "ip address",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:14:15.124438"
+        6,
+        4,
+        "2026-12-03 12:14:54.518130"
     ],
     "dhcp full name": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -225,9 +225,9 @@
         "dynamic host configuration protocol",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:14:31.948337"
+        6,
+        4,
+        "2026-12-03 12:15:06.438271"
     ],
     "dhcp purpose": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -235,9 +235,9 @@
         "1",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:14:38.068405"
+        6,
+        4,
+        "2026-12-03 12:16:09.301747"
     ],
     "dhcp ports": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -245,9 +245,9 @@
         "3",
         "_no explanation_",
         "_no notes_",
+        6,
         3,
-        2,
-        "2026-12-01 22:14:46.740508"
+        "2026-12-03 12:29:47.789805"
     ],
     "http full name": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -255,9 +255,9 @@
         "hypertext transfer protocol",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:14:59.700431"
+        6,
+        4,
+        "2026-12-03 12:16:42.174293"
     ],
     "http purpose": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -265,9 +265,9 @@
         "2",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:15:04.580400"
+        6,
+        4,
+        "2026-12-03 12:17:32.566233"
     ],
     "http port": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -275,9 +275,9 @@
         "tcp/80",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:15:09.724448"
+        6,
+        4,
+        "2026-12-03 12:17:38.492346"
     ],
     "https full name": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -285,9 +285,9 @@
         "hypertext transfer protocol secure",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:15:20.908558"
+        6,
+        4,
+        "2026-12-03 12:17:47.300615"
     ],
     "https purpose": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -295,9 +295,9 @@
         "4",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:15:58.188714"
+        6,
+        4,
+        "2026-12-03 12:19:43.377196"
     ],
     "https port": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -305,9 +305,9 @@
         "tcp/443",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:16:04.308823"
+        6,
+        4,
+        "2026-12-03 12:19:56.508334"
     ],
     "https 443 meaning": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -315,9 +315,9 @@
         "3",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:16:11.492652"
+        6,
+        4,
+        "2026-12-03 12:20:04.560323"
     ],
     "pop3 full name": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -325,9 +325,9 @@
         "post office protocol version 3",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:16:23.388883"
+        6,
+        4,
+        "2026-12-03 12:20:12.744748"
     ],
     "pop3 purpose": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -335,9 +335,9 @@
         "1",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:26:36.998806"
+        6,
+        4,
+        "2026-12-03 12:20:16.957301"
     ],
     "pop3 port": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -345,9 +345,9 @@
         "tcp/110",
         "_no explanation_",
         "_no notes_",
+        6,
         3,
-        2,
-        "2026-12-01 22:26:48.422525"
+        "2026-12-02 05:50:15.437336"
     ],
     "imap full name": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -355,9 +355,9 @@
         "internet message access protocol",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:26:55.790644"
+        6,
+        4,
+        "2026-12-03 12:21:00.059149"
     ],
     "imap purpose": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -367,7 +367,7 @@
         "_no notes_",
         3,
         2,
-        "2026-12-01 22:27:38.710666"
+        "2026-12-03 12:21:21.755981"
     ],
     "imap port": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -375,9 +375,9 @@
         "tcp/143",
         "_no explanation_",
         "_no notes_",
+        6,
         3,
-        2,
-        "2026-12-01 22:27:50.326728"
+        "2026-12-02 05:50:34.666134"
     ],
     "imap scenario": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -385,9 +385,9 @@
         "imap",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:27:58.158712"
+        6,
+        4,
+        "2026-12-03 12:21:54.289353"
     ],
     "smb full name": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -395,9 +395,9 @@
         "server message block",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:28:06.734863"
+        6,
+        4,
+        "2026-12-03 12:22:02.710852"
     ],
     "cifs full name": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -405,9 +405,9 @@
         "common internet file system",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:28:46.262857"
+        6,
+        4,
+        "2026-12-03 12:22:19.345442"
     ],
     "smb purpose": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -415,9 +415,9 @@
         "2",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:28:55.222996"
+        6,
+        4,
+        "2026-12-03 12:22:25.859430"
     ],
     "smb port": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -425,9 +425,9 @@
         "tcp/445",
         "_no explanation_",
         "_no notes_",
+        6,
         3,
-        2,
-        "2026-12-01 22:29:37.542972"
+        "2026-12-02 05:51:07.973763"
     ],
     "netbios full name": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -435,9 +435,9 @@
         "network basic input/output system",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:30:26.287183"
+        6,
+        4,
+        "2026-12-03 12:23:15.354455"
     ],
     "netbios purpose": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -445,9 +445,9 @@
         "4",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:30:37.351223"
+        6,
+        4,
+        "2026-12-03 12:23:25.742826"
     ],
     "netbios ports": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -457,7 +457,7 @@
         "_no notes_",
         3,
         2,
-        "2026-12-01 22:31:17.839354"
+        "2026-12-03 12:23:44.467759"
     ],
     "netbios name port": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -465,9 +465,9 @@
         "udp/137",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:31:27.159495"
+        6,
+        4,
+        "2026-12-03 12:23:55.763416"
     ],
     "netbios session port": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -475,9 +475,9 @@
         "tcp/139",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:31:32.159445"
+        6,
+        4,
+        "2026-12-03 12:24:00.872550"
     ],
     "ldap full name": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -485,9 +485,9 @@
         "lightweight directory access protocol",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:31:44.847369"
+        6,
+        4,
+        "2026-12-03 12:24:12.153085"
     ],
     "ldap purpose": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -495,9 +495,9 @@
         "2",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:31:51.623468"
+        6,
+        4,
+        "2026-12-03 12:25:32.186046"
     ],
     "ldap port": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -505,9 +505,9 @@
         "tcp/389",
         "_no explanation_",
         "_no notes_",
+        6,
         3,
-        2,
-        "2026-12-01 22:32:24.879748"
+        "2026-12-02 05:51:27.572201"
     ],
     "ldaps full name": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -515,9 +515,9 @@
         "lightweight directory access protocol secure",
         "_no explanation_",
         "_no notes_",
+        6,
         3,
-        2,
-        "2026-12-01 22:32:40.855786"
+        "2026-12-02 05:52:43.760172"
     ],
     "ldaps purpose": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -525,9 +525,9 @@
         "4",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:32:46.263672"
+        6,
+        4,
+        "2026-12-03 12:25:40.590659"
     ],
     "ldaps port": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -535,9 +535,9 @@
         "tcp/636",
         "_no explanation_",
         "_no notes_",
+        6,
         3,
-        2,
-        "2026-12-01 22:33:09.775685"
+        "2026-12-02 05:52:59.455274"
     ],
     "rdp full name": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -545,9 +545,9 @@
         "remote desktop protocol",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:33:17.015819"
+        6,
+        4,
+        "2026-12-03 12:25:54.884041"
     ],
     "rdp purpose": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -555,9 +555,9 @@
         "3",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:33:20.623717"
+        6,
+        4,
+        "2026-12-03 12:25:58.982167"
     ],
     "rdp port": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -565,9 +565,9 @@
         "tcp/3389",
         "_no explanation_",
         "_no notes_",
+        6,
         3,
-        2,
-        "2026-12-01 22:33:25.863725"
+        "2026-12-02 05:53:05.931815"
     ],
     "rdp os": [
         "Common Ports - CompTIA A+ 220-1201 - 2.1",
@@ -575,8 +575,8 @@
         "windows",
         "_no explanation_",
         "_no notes_",
-        3,
-        2,
-        "2026-12-01 22:33:31.679635"
+        6,
+        4,
+        "2026-12-03 12:26:02.333660"
     ]
 }
