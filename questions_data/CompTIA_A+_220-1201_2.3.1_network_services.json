@@ -1,0 +1,702 @@
+{
+    "dns full name": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what does dns stand for?",
+        "domain name system",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 18:57:53.882625"
+    ],
+    "dns purpose": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what is a dns server used for?\n1. translating names into ip addresses\n2. assigning ip addresses automatically\n3. keeping clocks accurate across devices\n4. filtering unsolicited email",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 18:58:00.635017"
+    ],
+    "dns reverse": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "true or false: dns can also resolve an ip address back to a name\n1. true\n2. false",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 18:58:06.147076"
+    ],
+    "dns port": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what port(s) does dns use?",
+        "udp/53",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 18:58:17.043533"
+    ],
+    "dhcp full name": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what does dhcp stand for?",
+        "dynamic host configuration protocol",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 18:58:35.452021"
+    ],
+    "dhcp purpose": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what is a dhcp server used for?\n1. translating names into ip addresses\n2. checking credentials and granting access\n3. sharing load across many servers\n4. assigning ip addresses automatically",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 18:58:43.836369"
+    ],
+    "dhcp redundancy": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "why do enterprises run multiple dhcp servers?\n1. to give each device a second address\n2. to separate wired and wireless devices\n3. another server can still assign addresses if one fails\n4. to avoid needing a dns server",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 18:58:51.716542"
+    ],
+    "dhcp ports": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what port(s) does dhcp use?\n1. tcp/67 and tcp/68\n2. udp/67 and udp/68\n3. udp/53 and udp/67\n4. udp/68 and udp/69",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 18:59:21.517460"
+    ],
+    "file share purpose": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what is a file share used for?\n1. storing files centrally for sharing\n2. queuing and managing print jobs\n3. collecting logs in one central place\n4. storing information in tables",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 18:59:36.477964"
+    ],
+    "smb full name": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what does smb stand for?",
+        "server message block",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 18:59:41.678171"
+    ],
+    "afp full name": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what does afp stand for?",
+        "apple filing protocol",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 18:59:51.110514"
+    ],
+    "windows file protocol": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "which file sharing protocol do windows systems commonly use?",
+        "smb",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:00:09.791082"
+    ],
+    "macos file protocol": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "which file sharing protocol do macos systems commonly use?",
+        "afp",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:00:15.679185"
+    ],
+    "smb port": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what port(s) does smb use?",
+        "tcp/445",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:00:23.391540"
+    ],
+    "print server purpose": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what is a print server used for?\n1. storing files centrally for sharing\n2. sending and receiving email\n3. queuing and managing print jobs\n4. filtering unsolicited email",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:00:30.559670"
+    ],
+    "ipp full name": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what does ipp stand for?",
+        "internet printing protocol",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:00:45.256143"
+    ],
+    "lpd full name": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what does lpd stand for?",
+        "line printer daemon",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:00:51.600448"
+    ],
+    "print protocols": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "which protocols can printers use to print across the network?\n1. smb, ipp, and ntp\n2. afp, dns, and lpd\n3. ipp, lpd, and dhcp\n4. smb, ipp, and lpd",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:01:19.497192"
+    ],
+    "mail server purpose": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what is a mail server used for?\n1. sending and receiving email\n2. collecting logs in one central place\n3. checking credentials and granting access\n4. storing files centrally for sharing",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:01:26.817454"
+    ],
+    "email uptime": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what makes email unusual among network services?\n1. it only runs in the cloud\n2. it needs no administration\n3. it only runs on local servers\n4. it has a very high uptime expectation",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:01:39.553875"
+    ],
+    "syslog purpose": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what is syslog used for?\n1. keeping clocks accurate across devices\n2. checking credentials and granting access\n3. collecting logs in one central place\n4. translating names into ip addresses",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:01:51.378365"
+    ],
+    "siem full name": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what does siem stand for?",
+        "security information and event manager",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:02:06.026845"
+    ],
+    "siem purpose": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what does a siem do with log files from many different systems?\n1. correlates them across systems\n2. keeps them only on each device\n3. deletes them after a short time\n4. compresses them without reading them",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:02:21.699338"
+    ],
+    "syslog space": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "why does a syslog server need a lot of log space?\n1. each log entry is very large\n2. logs from many systems are kept for a long time\n3. it stores a copy of every web page\n4. it backs up every device's operating system",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:02:33.611566"
+    ],
+    "syslog port": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what port(s) does syslog use?",
+        "udp/514",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:02:42.307827"
+    ],
+    "web server purpose": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what is a web server used for?\n1. sending and receiving email\n2. storing files centrally for sharing\n3. responding to browser requests\n4. checking credentials and granting access",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:03:16.501107"
+    ],
+    "http full name": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what does http stand for?",
+        "hypertext transfer protocol",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:03:23.109215"
+    ],
+    "https full name": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what does https stand for?",
+        "hypertext transfer protocol secure",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:03:30.341585"
+    ],
+    "html full name": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what does html stand for?",
+        "hypertext markup language",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:04:01.662411"
+    ],
+    "browser and html": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what does your browser do with the html files it gets from a web server?\n1. runs them on the web server\n2. stores them as encrypted email\n3. interprets them and displays the page\n4. forwards them to a proxy",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:04:14.894869"
+    ],
+    "http port": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what port(s) does http use?",
+        "tcp/80",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:04:20.879044"
+    ],
+    "https port": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what port(s) does https use?",
+        "tcp/443",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:04:25.743149"
+    ],
+    "aaa full name": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what does aaa stand for?",
+        "authentication, authorization, and accounting",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:04:39.423801"
+    ],
+    "aaa purpose": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what is an aaa server used for?\n1. assigning ip addresses automatically\n2. checking credentials and granting access\n3. collecting logs in one central place\n4. sharing load across many servers",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:04:53.536079"
+    ],
+    "aaa redundancy": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "why do enterprises create redundant authentication servers?\n1. to give each user two usernames\n2. because one server cannot store all passwords\n3. to speed up web browsing\n4. authentication is needed to reach every other resource",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:05:14.144914"
+    ],
+    "aaa home network": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "why is an authentication server rarely seen on a home network?\n1. home routers cannot authenticate users\n2. home networks require no passwords at all\n3. few services need it and credentials are shared\n4. it requires a license that homes cannot buy",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:05:24.497298"
+    ],
+    "database purpose": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what is a database server used for?\n1. storing information in tables\n2. storing files centrally for sharing\n3. collecting logs in one central place\n4. queuing and managing print jobs",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:05:41.897842"
+    ],
+    "sql full name": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what does sql stand for?",
+        "structured query language",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:05:54.938234"
+    ],
+    "relational database": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what makes a database relational?\n1. tables are linked to each other\n2. it stores data as files in folders\n3. it only contains one table\n4. it needs no query language",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:07:33.541379"
+    ],
+    "ntp full name": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what does ntp stand for?",
+        "network time protocol",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 19:07:43.157507"
+    ],
+    "ntp purpose": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what is an ntp server used for?\n1. assigning ip addresses automatically\n2. keeping clocks accurate across devices\n3. translating names into ip addresses\n4. collecting logs in one central place",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "ntp importance": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "why does accurate time matter on a network?\n1. logs must be compared and encryption needs the correct time\n2. it speeds up file transfers\n3. it increases wireless range\n4. it reduces the size of log files",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "ntp client": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what does an ntp client do?\n1. hosts the central clock for the network\n2. only runs on windows systems\n3. updates the time only at startup\n4. checks in with its ntp server periodically",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "ntp port": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what port(s) does ntp use?",
+        "udp/123",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "spam gateway purpose": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what is a spam gateway used for?\n1. sending and receiving email\n2. checking credentials and granting access\n3. filtering unsolicited email\n4. collecting logs in one central place",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "missing email folder": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "a legitimate email is missing. which folder should you check?",
+        "spam folder",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "utm full name": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what does utm stand for?",
+        "unified threat management",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "utm other name": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what is a utm also called?",
+        "next generation firewall",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "utm purpose": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what is a utm used for?\n1. sharing load across many servers\n2. combining many security functions in one device\n3. filtering unsolicited email only\n4. making requests on behalf of clients",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "utm functions": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "which functions can a utm combine?\n1. dhcp, dns, and ntp\n2. file sharing, printing, and email\n3. syslog, siem, and aaa\n4. firewall, url filtering, and vpn",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "utm placement": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "where do organizations commonly place a utm?\n1. between users and their printers\n2. between the dhcp server and its clients\n3. between the network and the internet\n4. on each user's computer",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "load balancer purpose": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what is a load balancer used for?\n1. making requests on behalf of clients\n2. sharing load across many servers\n3. filtering unsolicited email\n4. combining many security functions in one device",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "load balancer failure": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "a web server behind a load balancer fails. what does the load balancer do?\n1. stops all traffic until it is fixed\n2. removes it from rotation automatically\n3. keeps sending requests to the failed server\n4. waits for an administrator to remove it",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "load balancer recovery": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "when the repaired server is back, what does the load balancer do?\n1. starts sending it requests again automatically\n2. waits for an administrator to add it back\n3. keeps it out until the next day\n4. sends it only the failed requests",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "proxy purpose": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what is a proxy server used for?\n1. making requests on behalf of clients\n2. sharing load across many servers\n3. assigning ip addresses automatically\n4. filtering unsolicited email",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "proxy functions": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "which functions can a proxy server provide?\n1. dynamic addressing and time sync\n2. caching and content scanning\n3. log collection and name resolution\n4. printing and file sharing",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "proxy request": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "a client sends a request through a proxy. what does the proxy do?\n1. makes the request on the client's behalf\n2. sends the client's password to the website\n3. blocks the request without checking it\n4. lets the client contact the service directly",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "scada full name": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what does scada stand for?",
+        "supervisory control and data acquisition",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "ics full name": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what does ics stand for?",
+        "industrial control system",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "scada purpose": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what is scada used for?\n1. collecting logs in one central place\n2. sharing load across many servers\n3. controlling industrial equipment remotely\n4. combining many security functions in one device",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "scada segmentation": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "why are scada systems usually on a segmented network?\n1. they need more bandwidth than other systems\n2. they control valuable, important equipment\n3. they cannot use ip addresses\n4. they only work with wireless devices",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "legacy meaning": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what is a legacy system?\n1. an older system still in use\n2. a system that has been shut down\n3. a system running the newest software\n4. a cloud-only system",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "legacy kept": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "why are legacy systems often still in service?\n1. they are cheaper to run than new systems\n2. they cannot be turned off\n3. they never need maintenance\n4. they are still important and haven't been replaced",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "embedded meaning": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what is an embedded system?\n1. a general-purpose server\n2. a virtual machine\n3. a purpose-built device with no direct os access\n4. a spare backup system",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "embedded example": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "which is an example of an embedded system?\n1. a dhcp server\n2. a load balancer\n3. a web server\n4. a fire alarm system",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "embedded support": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "who provides the tools to support an embedded system?",
+        "manufacturer",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "iot full name": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "what does iot stand for?",
+        "internet of things",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "iot example": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "which is an example of an iot device?\n1. a load balancer\n2. a syslog server\n3. a database server\n4. a smart thermostat",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "iot security": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "why can iot devices be a security challenge?\n1. they cannot connect to a network\n2. makers may not be good at network security\n3. they require a dedicated authentication server\n4. they only work on cellular",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ],
+    "iot segmentation": [
+        "Network Services - CompTIA A+ 220-1201 - 2.3",
+        "why put iot devices on their own segmented network?\n1. to increase their wi-fi speed\n2. to avoid needing an ip address\n3. to let them share logs\n4. to limit access if one is compromised",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        0,
+        0,
+        "2026-11-28 22:59:00.958913"
+    ]
+}

@@ -1,0 +1,362 @@
+{
+    "ieee full name": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "what does ieee stand for?",
+        "institute of electrical and electronics engineers",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 15:05:51.443751"
+    ],
+    "ieee committee": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "which organization's 802.11 committee standardizes wi-fi networks?",
+        "ieee",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 15:05:55.499525"
+    ],
+    "802.11 common name": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "what are 802.11 networks commonly called?",
+        "wi-fi",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 15:05:57.899547"
+    ],
+    "802.11ac name": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "what is 802.11ac also called?",
+        "wi-fi 5",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 15:06:02.275557"
+    ],
+    "802.11ax name": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "what is 802.11ax also called?",
+        "wi-fi 6",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 15:06:08.315638"
+    ],
+    "802.11be name": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "what is 802.11be also called?",
+        "wi-fi 7",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 15:06:11.227514"
+    ],
+    "wi-fi 6e meaning": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "what does the e in wi-fi 6e stand for?",
+        "extended",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 15:06:36.483611"
+    ],
+    "wi-fi 5 mix-up": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "true or false: 802.11ax is also called wi-fi 5\n1. true\n2. false",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 15:06:40.307523"
+    ],
+    "wi-fi 6e addition": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "what does wi-fi 6e add over wi-fi 6?\n1. the 2.4 ghz band\n2. the 6 ghz band\n3. the 5 ghz band\n4. support for nfc",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 15:06:44.811579"
+    ],
+    "wi-fi frequencies": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "which frequency ranges do wi-fi networks commonly use?\n1. 1.9, 2.4, and 5 ghz\n2. 900 mhz, 2.4, and 5 ghz\n3. 2.4, 5, and 6 ghz\n4. 2.4, 5, and 60 ghz",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 15:06:49.459519"
+    ],
+    "channel concept": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "what is a wi-fi channel?\n1. a single exact frequency\n2. a type of antenna\n3. a group of frequencies referred to by one number\n4. the speed of a connection",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 15:07:41.667566"
+    ],
+    "why channels": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "why does the 802.11 committee group frequencies into channels?\n1. to make wi-fi signals travel farther\n2. channel numbers are easier to remember than exact frequencies\n3. to encrypt traffic on each frequency\n4. to limit how many devices can connect",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 15:09:04.483722"
+    ],
+    "channel widths": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "which channel widths are common on 802.11 networks?\n1. 20, 40, 80, and 160 mhz\n2. 10, 20, 40, and 80 mhz\n3. 20, 50, 100, and 200 mhz\n4. 22, 44, 88, and 176 mhz",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 15:09:09.611675"
+    ],
+    "wider channel benefit": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "what is the benefit of using a wider channel bandwidth?\n1. longer range\n2. less interference\n3. higher throughput\n4. stronger encryption",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 15:09:24.643691"
+    ],
+    "2.4 ghz non-overlapping channels": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "how many non-overlapping channels does the 2.4 ghz range have?",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 15:11:51.939824"
+    ],
+    "crowded band": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "which wi-fi frequency range has few channels and the most interference?",
+        "2.4 ghz",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 15:11:57.859843"
+    ],
+    "2.4 ghz interference": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "why can 2.4 ghz be a problem in an area with many wireless networks?\n1. it requires a license\n2. it cannot use 20 mhz channels\n3. it has too many channels to choose from\n4. it has few channels, so networks interfere with each other",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 15:12:08.379775"
+    ],
+    "why 5 ghz": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "why did wi-fi expand into the 5 ghz range?\n1. it has many more frequencies and wider channels\n2. 2.4 ghz requires a license\n3. it uses narrower channels\n4. bluetooth needed the 2.4 ghz range",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 15:13:02.715917"
+    ],
+    "5 ghz frequency count": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "true or false: the 5 ghz range has fewer frequencies available than the 2.4 ghz range\n1. true\n2. false",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 15:13:08.763911"
+    ],
+    "most spectrum band": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "which wi-fi frequency range has the most spectrum?",
+        "6 ghz",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 15:13:14.507953"
+    ],
+    "bluetooth frequency": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "which frequency range does bluetooth use?",
+        "2.4 ghz",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 15:13:19.139939"
+    ],
+    "unlicensed bands": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "why can you connect with 802.11 or bluetooth without a special license?\n1. they only use encrypted frequencies\n2. they only work at very short range\n3. the isp licenses them for you\n4. they use unlicensed ism frequencies",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 18:52:29.752251"
+    ],
+    "bluetooth range": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "what is the maximum range of consumer bluetooth devices?\n1. about 100 meters\n2. about 4 centimeters\n3. about 1 kilometer\n4. about 10 meters",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 18:53:09.545625"
+    ],
+    "bluetooth personal devices": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "why is bluetooth commonly used with personal devices like headsets?\n1. its range is more confined than 802.11\n2. it is faster than 802.11\n3. it uses the 6 ghz band\n4. it covers a whole building",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 18:53:14.945813"
+    ],
+    "rfid full name": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "what does rfid stand for?",
+        "radio frequency identification",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 18:53:23.138027"
+    ],
+    "rfid uses": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "what is rfid commonly used for?\n1. wireless headset audio\n2. access badges and inventory tags\n3. home internet access\n4. cellular phone calls",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 18:53:27.602230"
+    ],
+    "passive tag power": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "how does a passive rfid tag get its power?\n1. from a built-in battery\n2. from the scanner's radio signal\n3. from a nearby wi-fi access point\n4. from the user's phone over bluetooth",
+        "2",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 18:53:32.826610"
+    ],
+    "active tag range": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "which rfid tag type can be scanned from farther away, passive or active?",
+        "active",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 18:53:38.458453"
+    ],
+    "active tag reason": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "why can an active rfid tag be scanned from farther away?\n1. it uses a larger antenna\n2. it connects over wi-fi\n3. it has a battery that powers it\n4. it is powered by the scanner",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        3,
+        2,
+        "2026-12-03 18:53:46.130797"
+    ],
+    "pet scenario": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "a scanner identifies a pet's owner from a tiny implanted tag. which technology is this?\n1. nfc\n2. bluetooth\n3. 802.11\n4. rfid",
+        "4",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 14:59:59.787284"
+    ],
+    "rfid direction": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "true or false: rfid is generally one-way communication\n1. true\n2. false",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 15:02:18.459280"
+    ],
+    "nfc full name": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "what does nfc stand for?",
+        "near field communication",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 15:02:23.155292"
+    ],
+    "nfc builds on": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "which wireless technology does nfc build on?",
+        "rfid",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 15:02:27.203393"
+    ],
+    "nfc vs rfid": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "how does nfc differ from rfid?\n1. nfc allows two-way communication\n2. nfc has a longer range\n3. nfc requires a battery in the tag\n4. nfc can only read ids",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 15:03:35.123359"
+    ],
+    "nfc uses": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "what is nfc commonly used for?\n1. paying at a point-of-sale terminal\n2. streaming music to wireless speakers\n3. providing home internet access\n4. scanning inventory from across a warehouse",
+        "1",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 15:03:42.443360"
+    ],
+    "nfc device setup": [
+        "Wireless Network Technologies - CompTIA A+ 220-1201 - 2.2",
+        "a new smart device needs your network settings. how can nfc help?\n1. it increases the device's wi-fi range\n2. it replaces the access point\n3. your phone passes it the connection settings\n4. it encrypts the device's traffic",
+        "3",
+        "_no explanation_",
+        "_no notes_",
+        1,
+        1,
+        "2026-12-03 15:04:05.395517"
+    ]
+}
