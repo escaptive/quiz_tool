@@ -1,0 +1,250 @@
+{
+    "1.1.a": {
+        "question": "laptop keyboards usually connect to the motherboard using what?\n1. usb cable\n2. coaxial cable\n3. ribbon cable\n4. power cable",
+        "answer": "3",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:09:35.001204",
+        "tested this session?": false
+    },
+    "1.2.a": {
+        "question": "which is not a connection method for detachable and external keyboards?\n1. usb\n2. bluetooth\n3. docking station\n4. hdmi",
+        "answer": "4",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:09:55.441732",
+        "tested this session?": false
+    },
+    "1.2.b": {
+        "question": "compared to internal keyboards, detachable and external keyboards are what to replace?\n1. harder\n2. easier\n3. identical\n4. impossible",
+        "answer": "2",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:11:26.732889",
+        "tested this session?": false
+    },
+    "1.3.a": {
+        "question": "which keyboard type is software-based and not replaced as hardware?\n1. on-screen keyboard\n2. detachable keyboard\n3. external keyboard\n4. laptop keyboard",
+        "answer": "1",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:11:57.821929",
+        "tested this session?": false
+    },
+    "2.1.a": {
+        "question": "which is a common cause of non-working keys?\n1. low battery\n2. wrong time zone\n3. outdated bios\n4. liquid exposure",
+        "answer": "4",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:12:26.870481",
+        "tested this session?": false
+    },
+    "2.2.a": {
+        "question": "which is a common cause of sticky keys?\n1. incorrect layout settings\n2. food particles\n3. disabled backlight\n4. low battery",
+        "answer": "2",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:13:41.593006",
+        "tested this session?": false
+    },
+    "2.3.a": {
+        "question": "a single key repeats automatically. besides software settings, what can cause this?\n1. damaged key switch\n2. low battery\n3. disabled backlight\n4. wrong keyboard layout",
+        "answer": "1",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:14:07.530111",
+        "tested this session?": false
+    },
+    "2.4.a": {
+        "question": "pressing one key produces a different character. which setting is a likely cause?\n1. screen brightness\n2. keyboard layout\n3. power plan\n4. backlight",
+        "answer": "2",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:14:24.826202",
+        "tested this session?": false
+    },
+    "2.5.a": {
+        "question": "keys work but the backlight does not. where might the backlight be disabled?\n1. task manager\n2. device manager\n3. bios/uefi\n4. registry",
+        "answer": "3",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:14:35.826673",
+        "tested this session?": false
+    },
+    "3.1.a": {
+        "question": "what is the top visible part of a key called?\n1. keycap\n2. membrane\n3. scissor switch\n4. backlight layer",
+        "answer": "1",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:14:43.043561",
+        "tested this session?": false
+    },
+    "3.2.a": {
+        "question": "which mechanism under the keycap is common in laptops and not usually repaired individually?\n1. ribbon cable\n2. scissor switch or membrane\n3. keycap\n4. backlight layer",
+        "answer": "2",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:16:38.654736",
+        "tested this session?": false
+    },
+    "3.3.a": {
+        "question": "which keyboard component is easily damaged during replacement?\n1. keycap\n2. membrane\n3. backlight layer\n4. ribbon cable",
+        "answer": "4",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:17:10.023747",
+        "tested this session?": false
+    },
+    "3.4.a": {
+        "question": "the backlight layer is integrated into what?\n1. motherboard\n2. keyboard assembly\n3. display panel\n4. battery",
+        "answer": "2",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:17:34.424505",
+        "tested this session?": false
+    },
+    "4.0.a": {
+        "question": "before replacing a keyboard, what should you rule out first?\n1. hardware faults\n2. software issues\n3. battery wear\n4. cable damage",
+        "answer": "2",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:18:03.713700",
+        "tested this session?": false
+    },
+    "4.1.a": {
+        "question": "which pre-boot environment is used to test whether the keyboard works outside the operating system?\n1. command prompt\n2. task manager\n3. device manager\n4. bios/uefi",
+        "answer": "4",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:18:14.449651",
+        "tested this session?": false
+    },
+    "4.1.b": {
+        "question": "which is an accessibility setting to check for keyboard issues?\n1. filter keys\n2. secure boot\n3. safe mode\n4. hibernate",
+        "answer": "1",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:18:33.082066",
+        "tested this session?": false
+    },
+    "4.2.a": {
+        "question": "if an external usb keyboard works, the internal keyboard is likely what?\n1. clean\n2. faulty\n3. backlit\n4. updated",
+        "answer": "2",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:18:47.186466",
+        "tested this session?": false
+    },
+    "4.3.a": {
+        "question": "which is not part of a keyboard visual inspection?\n1. missing keys\n2. liquid damage\n3. outdated drivers\n4. physical cracks",
+        "answer": "3",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:18:56.779242",
+        "tested this session?": false
+    },
+    "5.1.a": {
+        "question": "which is not a safety precaution before replacing a keyboard?\n1. power off the device\n2. unplug the charger\n3. remove the battery if removable\n4. connect to the network",
+        "answer": "4",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:20:58.711242",
+        "tested this session?": false
+    },
+    "5.1.b": {
+        "question": "which protection should be used during keyboard replacement?\n1. esd strap and mat\n2. rubber gloves\n3. safety goggles\n4. face mask",
+        "answer": "1",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:21:10.423857",
+        "tested this session?": false
+    },
+    "5.2.a": {
+        "question": "after powering off and disconnecting the device, what is the next step in replacing a laptop keyboard?\n1. disconnect the ribbon cable\n2. connect the new cable\n3. remove the screws securing the keyboard\n4. power on and test",
+        "answer": "3",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:21:26.767676",
+        "tested this session?": false
+    },
+    "5.2.b": {
+        "question": "what is the final step after securing the new keyboard and screws?\n1. remove screws\n2. power on and test all keys\n3. unplug the charger\n4. disconnect the ribbon cable",
+        "answer": "2",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:21:42.336578",
+        "tested this session?": false
+    },
+    "5.2.c": {
+        "question": "ribbon cables use which type of connector, which must never be forced?\n1. usb\n2. sata\n3. hdmi\n4. zif",
+        "answer": "4",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:21:51.056515",
+        "tested this session?": false
+    },
+    "5.3.a": {
+        "question": "individual key replacement is not recommended if multiple keys are damaged or what is affected?\n1. backlight\n2. keycap color\n3. touchpad\n4. battery",
+        "answer": "1",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:22:03.641167",
+        "tested this session?": false
+    },
+    "5.4.a": {
+        "question": "which is a reason to replace the entire keyboard?\n1. light debris\n2. dust under keys\n3. backlight failure\n4. sticky keys without liquid damage",
+        "answer": "3",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:22:09.913136",
+        "tested this session?": false
+    },
+    "6.1.a": {
+        "question": "which problem can be fixed by cleaning alone?\n1. liquid spills\n2. burned circuits\n3. physical key breakage\n4. dust under keys",
+        "answer": "4",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:22:31.065956",
+        "tested this session?": false
+    },
+    "6.1.b": {
+        "question": "what must you do before cleaning a keyboard with isopropyl alcohol?\n1. remove the keycaps\n2. power off\n3. unplug the mouse\n4. update the bios",
+        "answer": "2",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:22:39.034029",
+        "tested this session?": false
+    },
+    "6.1.c": {
+        "question": "which is not a keyboard cleaning method?\n1. compressed air\n2. soft brush\n3. water rinse\n4. isopropyl alcohol",
+        "answer": "3",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:22:44.218156",
+        "tested this session?": false
+    },
+    "6.2.a": {
+        "question": "which requires keyboard replacement instead of cleaning?\n1. burned circuits\n2. dust\n3. light debris\n4. sticky keys without liquid damage",
+        "answer": "1",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:23:10.859202",
+        "tested this session?": false
+    },
+    "7.0.a": {
+        "question": "in professional it environments, keyboards are often replaced rather than what?\n1. cleaned\n2. repaired\n3. tracked\n4. tested",
+        "answer": "2",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 00:23:26.259395",
+        "tested this session?": false
+    },
+    "7.0.b": {
+        "question": "asset tracking may require manufacturer-approved parts and verification of what?\n1. serial number\n2. ip address\n3. os version\n4. mac address",
+        "answer": "1",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    }
+}

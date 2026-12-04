@@ -131,26 +131,27 @@ def main():
             mode_selected = True
             while mode_selected:
 
-                with open(chosen_filepath) as f:         #read content.json
-                    entries = json.load(f)              #use content from content.json to construct a dictionary containing ALL question data
+                with open(chosen_filepath) as f:         
+                    entries = json.load(f)              
 
-                decayed = {}                            #create dict. populates -> question_title : confidence decayed by time since last tested
-                timestamp = {}                        #create dict. populates -> question_titke : last tested 
+                decayed = {}                            
+                timestamp = {}                         
 
-                for title, data in entries.items():                             #iterate over question_title : data for each question
-                    decayed[title] = get_current_confidence(data[5], data[7])   #calculate and update decayed dictionary with decayed confidence
-                    timestamp[title] = get_duration(data[7])                  #calculate no. of hours_since_last_testd question is last tested, update timestamp 
+                for question_index, data in entries.items():                             
+                    decayed[question_index] = get_current_confidence(data["confidence"], data["time last tested"])   
+                    timestamp[question_index] = get_duration(data["time last tested"])                   
 
-                if mode_selection == '1':                                                                           #MODE 1: TEST AT RANDOM, WITH A BIAS TOWARD LOW CONFIDENCE QUESTIONS
-                    titles = list(decayed)                                                                  #creates list of question_titles
-                    weights = [11 - decayed[t] for t in titles]                                             #creates list of weights for teach question_title
-                    key = random.choices(titles, weights=weights)[0]                                        #chooses question_title at random, biased toward lower confidence questions                                                                       
+                if mode_selection == '1':                                                                           
+                    titles = list(decayed)                                                                  
+                    weights = [11 - decayed[t] for t in titles]                                             
+                    key = random.choices(titles, weights=weights)[0]                                                                                                               
                 elif mode_selection == '2':                                                                 
                     titles = dict(sorted(decayed.items(), key=lambda item: item[1]))                        
-                    key = list(titles)[0]                                                                   #retrives first question_title i.e. question_title with lowest confidence
-                elif mode_selection == '3':                                                                         #MODE 3: TEST QUESTIONS BASED ON WHEN THEY WERE LAST TESTED
-                    titles = dict(sorted(timestamp.items(), key=lambda item: item[1], reverse=True))      #sorts last_decayed by no. of hours_since_last_testd since last tested from high to low
-                    key = list(titles)[0]                                                                   #retrives first question_title i.e. question_title that was tested least recently
+                    key = list(titles)[0]                                                                   
+                elif mode_selection == '3':                                                                         
+                    titles = dict(sorted(timestamp.items(), key=lambda item: item[1], reverse=True))      
+                    key = list(titles)[0]                                                                   
+
 
                 # debug tool: - verify that the above code block orders questions by 
                 #               confidence or by time since last tested
@@ -164,9 +165,9 @@ def main():
                 #------------------------------------------------------------------
 
                 old_confidence = decayed[key]
-                old_streak = entries[key][6]
+                old_streak = entries[key]["streak"]
                 
-                question = entries[key][1]                                  
+                question = entries[key]["question"]                                  
                 print(question, '\n')                               
 
                 while True:
@@ -182,14 +183,14 @@ def main():
                         topic_selected = False
                         break
 
-                    check = answer_check(submission, entries[key][2])
+                    check = answer_check(submission, entries[key]["answer"])
                     if check == "correct":                                           #if user submission matches answer, CORRECT
                         print('\n' + "correct!")
                         new_streak = old_streak + 1                                                 #update streak
                         new_confidence = add_confidence(old_confidence, new_streak)                 #calculate confidence
-                        entries[key][5] = new_confidence                                            #update confidence
-                        entries[key][6] = new_streak                                                #update streak
-                        entries[key][7] = str(datetime.now())                                       #update time at which question was last tested i.e. now
+                        entries[key]["confidence"] = new_confidence                                            #update confidence
+                        entries[key]["streak"] = new_streak                                                #update streak
+                        entries[key]["time last tested"] = str(datetime.now())                                       #update time at which question was last tested i.e. now
                         session_stats['questions completed'] += 1
                         session_stats['correct'] += 1
                         print(f'confidence increased from {old_confidence} to {new_confidence}')
@@ -201,11 +202,11 @@ def main():
                                 "- check for correct usage of plural/singular words\n"
                                 )
                     elif check == "incorrect":                                                                      #if user submission does NOT match answer, WRONG
-                        print('\n' + "wrong! The answer is:", entries[key][2], '\n')                #inform incorrect answer given. Provide correct answer
+                        print('\n' + "wrong! The answer is:", entries[key]['answer'], '\n')                #inform incorrect answer given. Provide correct answer
                         new_confidence = subtract_confidence(old_confidence)
-                        entries[key][5] = new_confidence                                            #update confidence
-                        entries[key][6] = 0                                                         #update streak
-                        entries[key][7] = str(datetime.now())                                       #update time at which question was last tested i.e. now
+                        entries[key]["confidence"] = new_confidence                                            #update confidence
+                        entries[key]["streak"] = 0                                                         #update streak
+                        entries[key]["time last tested"] = str(datetime.now())                                       #update time at which question was last tested i.e. now
                         session_stats['questions completed'] += 1
                         session_stats['incorrect'] += 1
                         print(f'confidence decreased from {old_confidence} to {new_confidence}')

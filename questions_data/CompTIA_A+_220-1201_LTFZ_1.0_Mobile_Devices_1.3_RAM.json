@@ -1,0 +1,242 @@
+{
+    "1.0.a": {
+        "question": "what does ram stand for?\n1. rapid access module\n2. random access memory\n3. read-only access memory\n4. remote access memory",
+        "answer": "2",
+        "confidence": 3,
+        "streak": 2,
+        "time last tested": "2026-12-04 01:27:10.101846",
+        "tested this session?": false
+    },
+    "1.0.b": {
+        "question": "ram is what type of memory, meaning data is lost when the device is powered off?\n1. non-volatile\n2. permanent\n3. volatile\n4. flash",
+        "answer": "3",
+        "confidence": 3,
+        "streak": 2,
+        "time last tested": "2026-12-04 01:40:55.040158",
+        "tested this session?": false
+    },
+    "1.0.c": {
+        "question": "ram is much faster than what?\n1. cpu cache\n2. system registers\n3. storage drives\n4. video memory",
+        "answer": "3",
+        "confidence": 6,
+        "streak": 3,
+        "time last tested": "2026-12-04 01:33:20.433511",
+        "tested this session?": false
+    },
+    "1.0.d": {
+        "question": "which is not directly affected by ram?\n1. system speed\n2. multitasking performance\n3. application responsiveness\n4. display resolution",
+        "answer": "4",
+        "confidence": 3,
+        "streak": 2,
+        "time last tested": "2026-12-04 01:29:42.634757",
+        "tested this session?": false
+    },
+    "2.0.a": {
+        "question": "which is not a role of ram in mobile devices?\n1. load the operating system\n2. run applications efficiently\n3. store files permanently\n4. handle background tasks",
+        "answer": "3",
+        "confidence": 3,
+        "streak": 2,
+        "time last tested": "2026-12-04 01:29:38.770442",
+        "tested this session?": false
+    },
+    "3.1.a": {
+        "question": "which ram type is used in laptops and is smaller than desktop dimm ram?\n1. lpddr\n2. so-dimm\n3. ddr5\n4. udimm",
+        "answer": "2",
+        "confidence": 3,
+        "streak": 2,
+        "time last tested": "2026-12-04 01:41:11.968684",
+        "tested this session?": false
+    },
+    "3.2.a": {
+        "question": "which ram type is used in tablets, ultrabooks, and smartphones, and is designed to use less power?\n1. so-dimm\n2. dimm\n3. lpddr\n4. ecc",
+        "answer": "3",
+        "confidence": 3,
+        "streak": 2,
+        "time last tested": "2026-12-04 01:41:17.352846",
+        "tested this session?": false
+    },
+    "3.2.b": {
+        "question": "lpddr is often soldered directly to what?\n1. motherboard\n2. battery\n3. display\n4. storage drive",
+        "answer": "1",
+        "confidence": 3,
+        "streak": 2,
+        "time last tested": "2026-12-04 01:41:24.809017",
+        "tested this session?": false
+    },
+    "4.0.a": {
+        "question": "which is the newest ram generation listed for newer devices?\n1. ddr3\n2. ddr4\n3. ddr2\n4. ddr5",
+        "answer": "4",
+        "confidence": 6,
+        "streak": 3,
+        "time last tested": "2026-12-04 01:34:06.010985",
+        "tested this session?": false
+    },
+    "4.0.b": {
+        "question": "ram generations differ in speed and voltage and are not what?\n1. backward compatible\n2. volatile\n3. removable\n4. upgradeable",
+        "answer": "1",
+        "confidence": 3,
+        "streak": 2,
+        "time last tested": "2026-12-04 01:41:32.313794",
+        "tested this session?": false
+    },
+    "4.0.c": {
+        "question": "what must support the ram type?\n1. battery\n2. motherboard\n3. display\n4. charger",
+        "answer": "2",
+        "confidence": 3,
+        "streak": 2,
+        "time last tested": "2026-12-04 01:31:20.837872",
+        "tested this session?": false
+    },
+    "5.0.a": {
+        "question": "which ram size is standard for modern systems?\n1. 2 gb\n2. 4 gb\n3. 8 gb\n4. 16 gb",
+        "answer": "3",
+        "confidence": 3,
+        "streak": 2,
+        "time last tested": "2026-12-04 01:33:34.962328",
+        "tested this session?": false
+    },
+    "5.0.b": {
+        "question": "16 gb or more of ram is suited to what?\n1. basic usage\n2. standard systems\n3. high performance systems\n4. low power devices",
+        "answer": "3",
+        "confidence": 3,
+        "streak": 2,
+        "time last tested": "2026-12-04 01:41:35.857814",
+        "tested this session?": false
+    },
+    "5.0.c": {
+        "question": "insufficient ram can cause slowdowns even if what is fast?\n1. display\n2. network\n3. battery\n4. storage",
+        "answer": "4",
+        "confidence": 6,
+        "streak": 3,
+        "time last tested": "2026-12-04 01:31:39.678551",
+        "tested this session?": false
+    },
+    "6.0.a": {
+        "question": "which is not checked before replacing ram?\n1. supported ram type\n2. maximum ram supported\n3. number of ram slots\n4. battery health",
+        "answer": "4",
+        "confidence": 3,
+        "streak": 2,
+        "time last tested": "2026-12-04 01:32:58.865287",
+        "tested this session?": false
+    },
+    "7.0.a": {
+        "question": "which is not a built-in tool for monitoring ram usage?\n1. task manager\n2. system information utilities\n3. disk defragmenter\n4. bios/uefi hardware information",
+        "answer": "3",
+        "confidence": 3,
+        "streak": 2,
+        "time last tested": "2026-12-04 01:41:48.881801",
+        "tested this session?": false
+    },
+    "7.0.b": {
+        "question": "high ram usage may indicate too many background apps, insufficient ram, or what?\n1. dead pixels\n2. memory leaks\n3. low battery\n4. loose cables",
+        "answer": "2",
+        "confidence": 3,
+        "streak": 2,
+        "time last tested": "2026-12-04 01:41:54.594164",
+        "tested this session?": false
+    },
+    "8.1.a": {
+        "question": "which protection should be used when replacing ram?\n1. rubber gloves\n2. safety goggles\n3. face mask\n4. anti-static wrist strap",
+        "answer": "4",
+        "confidence": 3,
+        "streak": 2,
+        "time last tested": "2026-12-04 01:42:14.978946",
+        "tested this session?": false
+    },
+    "8.1.b": {
+        "question": "which is not a safety precaution before replacing ram?\n1. power off the device\n2. disconnect the power cable\n3. remove the battery if removable\n4. run a virus scan",
+        "answer": "4",
+        "confidence": 3,
+        "streak": 2,
+        "time last tested": "2026-12-04 01:42:23.386842",
+        "tested this session?": false
+    },
+    "8.2.a": {
+        "question": "what is removed first to access ram in a laptop?\n1. bottom panel or service cover\n2. keyboard\n3. display\n4. motherboard",
+        "answer": "1",
+        "confidence": 3,
+        "streak": 2,
+        "time last tested": "2026-12-04 01:42:43.339826",
+        "tested this session?": false
+    },
+    "8.2.b": {
+        "question": "ram is inserted at the correct angle and pressed down until what locks?\n1. screws\n2. latches\n3. clips\n4. cover",
+        "answer": "3",
+        "confidence": 3,
+        "streak": 2,
+        "time last tested": "2026-12-04 01:42:46.291595",
+        "tested this session?": false
+    },
+    "8.3.a": {
+        "question": "soldered ram cannot be what?\n1. tested\n2. cooled\n3. monitored\n4. upgraded",
+        "answer": "4",
+        "confidence": 3,
+        "streak": 2,
+        "time last tested": "2026-12-04 01:42:49.795864",
+        "tested this session?": false
+    },
+    "8.3.b": {
+        "question": "if soldered ram is faulty, what may need replacement?\n1. entire motherboard\n2. battery\n3. keyboard\n4. display",
+        "answer": "1",
+        "confidence": 3,
+        "streak": 2,
+        "time last tested": "2026-12-04 01:42:53.892035",
+        "tested this session?": false
+    },
+    "9.0.a": {
+        "question": "what is a symptom of faulty ram?\n1. blue screen and random reboots\n2. slow performance\n3. no display and beeping errors\n4. screen flickering",
+        "answer": "1",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 01:33:49.386530",
+        "tested this session?": false
+    },
+    "9.0.b": {
+        "question": "what is a symptom of insufficient ram?\n1. system fails to boot\n2. blue screen and random reboots\n3. slow performance\n4. no display and beeping errors",
+        "answer": "3",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 01:30:09.355510",
+        "tested this session?": false
+    },
+    "9.0.c": {
+        "question": "what is a symptom of loose ram?\n1. slow performance\n2. no display and beeping errors\n3. blue screen and random reboots\n4. system fails to boot",
+        "answer": "4",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 01:39:55.334605",
+        "tested this session?": false
+    },
+    "9.0.d": {
+        "question": "what is a symptom of incompatible ram?\n1. no display and beeping errors\n2. slow performance\n3. blue screen and random reboots\n4. system fails to boot",
+        "answer": "1",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 01:40:44.656211",
+        "tested this session?": false
+    },
+    "10.0.a": {
+        "question": "after powering off the device, what is the next troubleshooting step?\n1. run memory diagnostics\n2. reseat the ram\n3. check system specifications\n4. test with known-good ram",
+        "answer": "2",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 01:33:31.698025",
+        "tested this session?": false
+    },
+    "10.0.b": {
+        "question": "after testing with known-good ram, what is the next step?\n1. check system specifications\n2. reseat the ram\n3. power off the device\n4. run memory diagnostics",
+        "answer": "1",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 01:32:44.648349",
+        "tested this session?": false
+    },
+    "10.0.c": {
+        "question": "what is the final troubleshooting step?\n1. reseat the ram\n2. check system specifications\n3. run memory diagnostics\n4. power off the device",
+        "answer": "3",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 01:40:50.824100",
+        "tested this session?": false
+    }
+}
