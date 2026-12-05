@@ -1,0 +1,154 @@
+{
+    "2.0.a": {
+        "question": "what does rf stand for?",
+        "answer": "radio frequency",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "2.0.b": {
+        "question": "wi-fi antenna connectors carry what?\n1. power\n2. video\n3. radio signals\n4. stored data",
+        "answer": "3",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "2.0.c": {
+        "question": "the antenna connector links the antenna to what?\n1. battery\n2. wireless card or logic board\n3. display\n4. speaker",
+        "answer": "2",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "3.0.a": {
+        "question": "replacing wi-fi antenna: which part do you grip to disconnect the cable?\n1. connector head\n2. cable sheath\n3. cable midpoint\n4. cable near antenna",
+        "answer": "1",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "3.0.b": {
+        "question": "internal antenna cables are thin and often what?\n1. metal-plated\n2. waterproof\n3. color-coded\n4. glued down",
+        "answer": "3",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "4.0.a": {
+        "question": "which is not a common antenna location?\n1. device edges\n2. display bezel\n3. behind metal frames\n4. plastic frames",
+        "answer": "3",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "6.0.a": {
+        "question": "which does not interfere with wi-fi antennas?\n1. batteries\n2. speakers\n3. display shielding\n4. plastic edges",
+        "answer": "4",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "6.0.b": {
+        "question": "which material blocks wireless signals?\n1. plastic\n2. metal\n3. glass\n4. rubber",
+        "answer": "2",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "7.0.a": {
+        "question": "which component processes wireless data?\n1. wi-fi antenna\n2. connector\n3. battery\n4. wi-fi card",
+        "answer": "4",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "7.0.b": {
+        "question": "troubleshooting wi-fi: a working card with a disconnected antenna still shows what?\n1. normal signal\n2. faster speeds\n3. wi-fi errors\n4. no change",
+        "answer": "3",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "9.1.a": {
+        "question": "replacing wi-fi antenna: which tool should be used?\n1. metal screwdriver\n2. plastic spudger\n3. pliers\n4. hammer",
+        "answer": "2",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "9.1.b": {
+        "question": "replacing wi-fi antenna: which is not a proper technique?\n1. power off first\n2. align connector first\n3. press at an angle\n4. press straight down",
+        "answer": "3",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "9.2.b": {
+        "question": "troubleshooting wi-fi: weak signal after repair. what do you check first?\n1. battery\n2. antenna connections\n3. screen\n4. storage",
+        "answer": "2",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "10.0.a": {
+        "question": "what does mimo stand for?",
+        "answer": "multiple input multiple output",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "10.0.c": {
+        "question": "replacing wi-fi antenna: with multiple antennas, how many connectors must be attached?\n1. one\n2. two\n3. half\n4. all",
+        "answer": "4",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "11.0.a": {
+        "question": "troubleshooting wi-fi: network not detected. likely cause?\n1. antenna disconnected\n2. damaged antenna cable\n3. poor placement\n4. antenna not seated",
+        "answer": "1",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "11.0.b": {
+        "question": "troubleshooting wi-fi: signal drops. likely cause?\n1. antenna disconnected\n2. disabled in settings\n3. damaged antenna cable\n4. wrong password",
+        "answer": "3",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "11.0.c": {
+        "question": "troubleshooting wi-fi: works only near router. likely cause?\n1. antenna disconnected\n2. antenna not seated\n3. damaged antenna cable\n4. wrong password",
+        "answer": "2",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "11.0.d": {
+        "question": "troubleshooting wi-fi: weak signal. likely cause?\n1. poor placement or loose connector\n2. disabled in settings\n3. antenna disconnected\n4. damaged antenna cable",
+        "answer": "1",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    }
+}

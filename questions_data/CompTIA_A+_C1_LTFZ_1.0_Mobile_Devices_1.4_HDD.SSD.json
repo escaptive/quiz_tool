@@ -1,0 +1,266 @@
+{
+    "1.0.a": {
+        "question": "which two drive types provide mobile storage?\n1. hdd or ssd\n2. ram or rom\n3. cd or dvd\n4. usb or sd",
+        "answer": "1",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 13:47:09.171522",
+        "tested this session?": false
+    },
+    "1.0.b": {
+        "question": "storage holds the os, apps, and what?\n1. bios\n2. user data\n3. firmware\n4. cache",
+        "answer": "2",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 13:47:36.540108",
+        "tested this session?": false
+    },
+    "2.1.a": {
+        "question": "hdds store data on what?\n1. flash chips\n2. optical discs\n3. spinning platters\n4. tape",
+        "answer": "3",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 13:47:58.571589",
+        "tested this session?": false
+    },
+    "2.2.a": {
+        "question": "which is not an hdd trait?\n1. moving parts\n2. slower speed\n3. higher power use\n4. silent operation",
+        "answer": "4",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 13:48:04.763618",
+        "tested this session?": false
+    },
+    "2.3.a": {
+        "question": "hdds are mostly found in which laptops?\n1. ultrabooks\n2. premium\n3. older\n4. modern",
+        "answer": "3",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 13:48:09.395976",
+        "tested this session?": false
+    },
+    "2.4.a": {
+        "question": "standard hdd laptop size?\n1. 1.8-inch\n2. 3.5-inch\n3. 5.25-inch\n4. 2.5-inch",
+        "answer": "4",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 13:48:20.564159",
+        "tested this session?": false
+    },
+    "2.5.a": {
+        "question": "most common hdd interface?\n1. sata\n2. pcie\n3. m.2\n4. emmc",
+        "answer": "1",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 13:48:25.659615",
+        "tested this session?": false
+    },
+    "3.1.a": {
+        "question": "ssds use what type of memory?\n1. magnetic\n2. optical\n3. flash\n4. tape",
+        "answer": "3",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 13:48:30.596108",
+        "tested this session?": false
+    },
+    "3.2.a": {
+        "question": "which is not an ssd trait?\n1. no moving parts\n2. silent\n3. low power use\n4. more heat",
+        "answer": "4",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 13:49:12.500176",
+        "tested this session?": false
+    },
+    "3.3.a": {
+        "question": "ssds are common in which laptops?\n1. legacy\n2. budget\n3. older\n4. modern",
+        "answer": "4",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 13:49:16.124059",
+        "tested this session?": false
+    },
+    "4.1.a": {
+        "question": "sata ssds often replace what?\n1. ram\n2. batteries\n3. hdds\n4. nvme",
+        "answer": "3",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 13:49:23.108181",
+        "tested this session?": false
+    },
+    "4.1.b": {
+        "question": "sata ssds are slower than what?\n1. hdd\n2. emmc\n3. nvme\n4. optical",
+        "answer": "3",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 13:49:29.564447",
+        "tested this session?": false
+    },
+    "4.2.a": {
+        "question": "nvme ssds use which interface?\n1. sata\n2. pcie\n3. usb\n4. emmc",
+        "answer": "2",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 13:49:41.899949",
+        "tested this session?": false
+    },
+    "4.3.a": {
+        "question": "m.2 ssds can be sata or what?\n1. emmc\n2. ide\n3. nvme\n4. scsi",
+        "answer": "3",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 13:49:47.572264",
+        "tested this session?": false
+    },
+    "4.3.b": {
+        "question": "m.2 ssds plug directly into what?\n1. motherboard\n2. battery\n3. keyboard\n4. display",
+        "answer": "1",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 13:52:27.052353",
+        "tested this session?": false
+    },
+    "4.4.a": {
+        "question": "pcie ssds are found in which laptops?\n1. budget\n2. older\n3. legacy\n4. premium",
+        "answer": "4",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 13:52:38.148914",
+        "tested this session?": false
+    },
+    "5.0.a": {
+        "question": "which is not a reason ssds suit mobile devices?\n1. speed\n2. durability\n3. battery efficiency\n4. mechanical design",
+        "answer": "4",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 13:53:06.628506",
+        "tested this session?": false
+    },
+    "6.0.a": {
+        "question": "embedded storage in tablets and budget laptops uses which interface?\n1. sata\n2. emmc\n3. pcie\n4. m.2",
+        "answer": "2",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 13:55:06.844657",
+        "tested this session?": false
+    },
+    "7.2.a": {
+        "question": "replacing storage drive: after powering off, what is disconnected?\n1. keyboard\n2. power and battery\n3. display\n4. storage",
+        "answer": "2",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "7.2.b": {
+        "question": "replacing storage drive: after locating the storage, what is the next step?\n1. reassemble\n2. restore os\n3. open the panel\n4. remove screws or connector",
+        "answer": "4",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "7.2.c": {
+        "question": "replacing storage drive: what is the final step?\n1. reassemble the device\n2. restore os or data\n3. remove screws\n4. use esd protection",
+        "answer": "2",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "8.0.a": {
+        "question": "which storage is common in tablets and thin laptops?\n1. emmc and soldered ssd\n2. hdd\n3. optical drive\n4. usb drive",
+        "answer": "1",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "8.0.b": {
+        "question": "soldered storage cannot be what?\n1. read\n2. backed up\n3. upgraded\n4. cooled",
+        "answer": "3",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "8.0.c": {
+        "question": "if soldered storage fails, what may need replacing?\n1. battery\n2. display\n3. keyboard\n4. entire motherboard",
+        "answer": "4",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "9.0.a": {
+        "question": "what must be done to user data before replacing storage?\n1. backup\n2. delete\n3. encrypt\n4. format",
+        "answer": "1",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "9.0.b": {
+        "question": "replacing storage: what should be available before replacement?\n1. spare battery\n2. os recovery media\n3. extra ram\n4. usb mouse",
+        "answer": "2",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "9.0.c": {
+        "question": "which two methods copy a drive?\n1. formatting or wiping\n2. defragging or trimming\n3. imaging or cloning\n4. caching or paging",
+        "answer": "3",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "9.0.d": {
+        "question": "technicians must protect user data and minimize what?\n1. cost\n2. downtime\n3. weight\n4. noise",
+        "answer": "2",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "10.0.a": {
+        "question": "slow boot times suggest which aging drive?\n1. ssd\n2. emmc\n3. nvme\n4. hdd",
+        "answer": "4",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "10.0.b": {
+        "question": "which storage issue is specific to ssds?\n1. slow boot\n2. corrupted file system\n3. firmware issues\n4. physical damage",
+        "answer": "3",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "10.0.c": {
+        "question": "which is not a common storage issue?\n1. drive not detected\n2. corrupted file system\n3. physical damage\n4. backlight failure",
+        "answer": "4",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "11.0.a": {
+        "question": "which storage should be used?\n1. cheapest\n2. used\n3. manufacturer-approved\n4. unbranded",
+        "answer": "3",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "11.0.b": {
+        "question": "which is not a best practice?\n1. follow esd safety\n2. verify interface compatibility\n3. check form factor size\n4. skip firmware updates",
+        "answer": "4",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    }
+}

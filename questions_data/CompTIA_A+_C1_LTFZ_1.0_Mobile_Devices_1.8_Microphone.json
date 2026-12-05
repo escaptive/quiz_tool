@@ -1,0 +1,234 @@
+{
+    "1.0.a": {
+        "question": "a microphone is what type of component?\n1. output\n2. input\n3. storage\n4. power",
+        "answer": "2",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "1.0.b": {
+        "question": "which is not an it use of microphones?\n1. voice calls\n2. video conferencing\n3. printing documents\n4. voice commands",
+        "answer": "3",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "3.1.a": {
+        "question": "which microphone handles phone calls and voice recording?\n1. secondary\n2. array\n3. external\n4. primary",
+        "answer": "4",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "3.1.b": {
+        "question": "where is the primary microphone usually located?\n1. bottom\n2. top edge\n3. rear\n4. screen",
+        "answer": "1",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "3.2.a": {
+        "question": "which microphone is used for noise cancellation?\n1. primary\n2. secondary\n3. array\n4. external",
+        "answer": "2",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "3.3.a": {
+        "question": "multiple microphones working together are called what?\n1. daughterboard\n2. primary mic\n3. microphone array\n4. secondary mic",
+        "answer": "3",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "4.0.a": {
+        "question": "a microphone first converts sound waves into what?\n1. digital data\n2. light\n3. heat\n4. electrical signals",
+        "answer": "4",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "5.0.a": {
+        "question": "which is not a typical microphone location?\n1. bottom edge\n2. near charging port\n3. inside the battery\n4. near rear camera",
+        "answer": "3",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "5.0.b": {
+        "question": "small holes on a device are often what?\n1. screw holes\n2. microphone openings\n3. antenna ports\n4. camera lenses",
+        "answer": "2",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "6.1.a": {
+        "question": "troubleshooting microphone: no sound input. which is a cause?\n1. loose internal connection\n2. dust blocking opening\n3. app permissions\n4. electrical interference",
+        "answer": "1",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "6.2.a": {
+        "question": "troubleshooting microphone: muffled sound. which is a cause?\n1. loose internal connection\n2. software conflict\n3. app permissions\n4. dust blocking opening",
+        "answer": "4",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "6.3.a": {
+        "question": "troubleshooting microphone: static audio. which is a cause?\n1. dust blocking opening\n2. electrical interference\n3. app permissions\n4. moisture damage",
+        "answer": "2",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "6.4.a": {
+        "question": "troubleshooting microphone: works in some apps only. which is a cause?\n1. moisture damage\n2. loose connection\n3. app permission issues\n4. blocked opening",
+        "answer": "3",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "7.1.a": {
+        "question": "troubleshooting microphone: which is not a software step?\n1. check permissions\n2. restart device\n3. replace the microphone\n4. update the os",
+        "answer": "3",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "7.2.a": {
+        "question": "troubleshooting microphone: which is not a physical inspection step?\n1. check opening for blockage\n2. update the os\n3. look for physical damage\n4. check liquid indicators",
+        "answer": "2",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "7.2.b": {
+        "question": "troubleshooting microphone: what is ruled out before replacing hardware?\n1. hardware faults\n2. liquid damage\n3. blockage\n4. software issues",
+        "answer": "4",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "8.0.a": {
+        "question": "replacing microphone: microphones are usually soldered or connected by what?\n1. usb cables\n2. flex cables\n3. coax cables\n4. power cables",
+        "answer": "2",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "8.0.b": {
+        "question": "replacing microphone: some are part of what assembly?\n1. battery pack\n2. display panel\n3. charging port assembly\n4. keyboard",
+        "answer": "3",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "9.1.a": {
+        "question": "replacing microphone: what is the first step?\n1. test\n2. remove flex cable\n3. update os\n4. power off",
+        "answer": "4",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "9.2.a": {
+        "question": "what does esd stand for?",
+        "answer": "electrostatic discharge",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "9.2.b": {
+        "question": "replacing microphone: esd protection uses a wrist strap or what?\n1. mat\n2. glove\n3. goggles\n4. mask",
+        "answer": "1",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "9.3.a": {
+        "question": "replacing microphone: which is not part of manufacturer guidelines?\n1. disassembly steps\n2. screw placement\n3. torque levels\n4. cheaper parts",
+        "answer": "4",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "9.4.a": {
+        "question": "replacing microphone: flex cables must not be what?\n1. aligned\n2. bent or torn\n3. seated\n4. inspected",
+        "answer": "2",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "9.5.a": {
+        "question": "replacing microphone: which is not a post-replacement test?\n1. calls\n2. recording\n3. voice commands\n4. screen rotation",
+        "answer": "4",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "10.0.a": {
+        "question": "replacing microphone: which is not a replacement risk?\n1. damaging nearby components\n2. tearing ribbon cables\n3. blocking mic opening\n4. overcharging the battery",
+        "answer": "4",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "11.1.a": {
+        "question": "replacing microphone: which type often needs board-level repair?\n1. modular\n2. built-in\n3. external\n4. array",
+        "answer": "2",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "11.2.a": {
+        "question": "replacing microphone: which type is easier to replace?\n1. built-in\n2. integrated\n3. soldered\n4. modular",
+        "answer": "4",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "12.0.a": {
+        "question": "which controls app access to the microphone?\n1. permissions\n2. drivers\n3. ram\n4. battery",
+        "answer": "1",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "12.0.b": {
+        "question": "unauthorized microphone access is a risk to what?\n1. speed\n2. power\n3. privacy\n4. storage",
+        "answer": "3",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    }
+}

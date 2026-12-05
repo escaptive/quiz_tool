@@ -1,0 +1,210 @@
+{
+    "1.0.a": {
+        "question": "a webcam is designed mainly for what?\n1. still photos\n2. document scanning\n3. live video\n4. storage",
+        "answer": "3",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 20:54:38.202372",
+        "tested this session?": false
+    },
+    "1.0.b": {
+        "question": "which is not a place cameras are found?\n1. smartphones\n2. tablets\n3. hard drives\n4. laptops",
+        "answer": "3",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 20:55:20.954112",
+        "tested this session?": false
+    },
+    "1.0.c": {
+        "question": "which is not an it use of cameras?\n1. video conferencing\n2. identity verification\n3. security monitoring\n4. data storage",
+        "answer": "4",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 20:59:52.323382",
+        "tested this session?": false
+    },
+    "2.1.a": {
+        "question": "front-facing cameras are used mainly for what?\n1. document scanning\n2. facial recognition\n3. asset documentation\n4. high-res photos",
+        "answer": "2",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 21:01:00.507680",
+        "tested this session?": false
+    },
+    "2.2.a": {
+        "question": "rear-facing cameras are used for what?\n1. facial recognition\n2. video calls\n3. user authentication\n4. document scanning",
+        "answer": "4",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 21:01:07.595691",
+        "tested this session?": false
+    },
+    "2.2.b": {
+        "question": "which camera usually has higher resolution?\n1. front-facing\n2. rear-facing\n3. external\n4. built-in",
+        "answer": "2",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 21:01:24.115345",
+        "tested this session?": false
+    },
+    "2.3.a": {
+        "question": "built-in webcams connect internally via what?\n1. hdmi\n2. ethernet\n3. internal usb\n4. bluetooth",
+        "answer": "3",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 21:03:10.227386",
+        "tested this session?": false
+    },
+    "3.0.a": {
+        "question": "which camera part converts light into digital data?\n1. lens\n2. housing\n3. ribbon cable\n4. image sensor",
+        "answer": "4",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 21:03:33.171700",
+        "tested this session?": false
+    },
+    "3.0.b": {
+        "question": "which camera part focuses light?\n1. lens\n2. image sensor\n3. housing\n4. ribbon cable",
+        "answer": "1",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 21:03:39.268106",
+        "tested this session?": false
+    },
+    "3.0.c": {
+        "question": "in mobile devices, camera parts are combined into what?\n1. the battery\n2. one module\n3. the display\n4. separate boards",
+        "answer": "2",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 21:03:47.667823",
+        "tested this session?": false
+    },
+    "4.1.a": {
+        "question": "what does zif stand for?",
+        "answer": "zero insertion force",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 21:03:58.973782",
+        "tested this session?": false
+    },
+    "4.1.b": {
+        "question": "internal cameras connect using what?\n1. usb cable\n2. hdmi cable\n3. ribbon cable\n4. power cable",
+        "answer": "3",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 21:05:25.156204",
+        "tested this session?": false
+    },
+    "4.2.a": {
+        "question": "replacing external webcam: what connection is used?\n1. ribbon cable\n2. zif\n3. soldering\n4. usb",
+        "answer": "4",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 21:05:51.203814",
+        "tested this session?": false
+    },
+    "5.1.a": {
+        "question": "troubleshooting camera: which is not a cause of camera not working?\n1. disabled in os\n2. outdated drivers\n3. dirty lens\n4. privacy settings blocking",
+        "answer": "3",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 21:11:45.828542",
+        "tested this session?": false
+    },
+    "5.2.a": {
+        "question": "troubleshooting camera: which is not a cause of poor image quality?\n1. dirty lens\n2. low lighting\n3. incorrect resolution\n4. disabled in os",
+        "answer": "4",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 21:12:05.732689",
+        "tested this session?": false
+    },
+    "5.3.a": {
+        "question": "troubleshooting camera: which is not a cause of camera not detected?\n1. driver issues\n2. low lighting\n3. disabled in bios/uefi\n4. hardware failure",
+        "answer": "2",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 21:12:27.820621",
+        "tested this session?": false
+    },
+    "6.0.a": {
+        "question": "which is not a camera protection method?\n1. physical shutter\n2. higher resolution\n3. privacy cover\n4. os permissions",
+        "answer": "2",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 21:13:05.692695",
+        "tested this session?": false
+    },
+    "6.0.b": {
+        "question": "which cannot disable camera access?\n1. bios/uefi\n2. os privacy settings\n3. camera lens\n4. device management policies",
+        "answer": "3",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 21:13:14.965154",
+        "tested this session?": false
+    },
+    "7.1.a": {
+        "question": "replacing camera: cameras are replaced, not what?\n1. tested\n2. cleaned\n3. disabled\n4. upgraded",
+        "answer": "4",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 21:19:12.997880",
+        "tested this session?": false
+    },
+    "7.1.b": {
+        "question": "replacing camera: which part must be used?\n1. exact replacement part\n2. cheapest part\n3. any usb camera\n4. used part",
+        "answer": "1",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 21:20:24.077863",
+        "tested this session?": false
+    },
+    "7.1.c": {
+        "question": "replacing mobile camera: which is not a step?\n1. power off\n2. remove display or back cover\n3. format the storage\n4. disconnect ribbon cable",
+        "answer": "3",
+        "confidence": 1,
+        "streak": 1,
+        "time last tested": "2026-12-04 21:21:32.758338",
+        "tested this session?": false
+    },
+    "7.2.a": {
+        "question": "replacing laptop webcam: where is it usually located?\n1. keyboard deck\n2. bottom panel\n3. display bezel\n4. hinge cover",
+        "answer": "3",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "8.0.a": {
+        "question": "troubleshooting camera: which tool checks status and updates drivers?\n1. task manager\n2. disk cleanup\n3. event log\n4. device manager",
+        "answer": "4",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "8.0.b": {
+        "question": "troubleshooting camera: what is checked before replacing hardware?\n1. battery\n2. display\n3. driver issues\n4. storage",
+        "answer": "3",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "9.0.a": {
+        "question": "which is not a configurable camera setting?\n1. resolution\n2. frame rate\n3. default camera\n4. battery capacity",
+        "answer": "4",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    },
+    "9.0.b": {
+        "question": "troubleshooting camera: which is not caused by incorrect settings?\n1. blurry video\n2. black screen\n3. liquid damage\n4. app not detecting camera",
+        "answer": "3",
+        "confidence": 0,
+        "streak": 0,
+        "time last tested": "2026-12-01 14:53:35.279817",
+        "tested this session?": false
+    }
+}
